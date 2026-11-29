@@ -1,142 +1,142 @@
 [
   {
-    "source_uri": "https://www.nytimes.com/2026/11/24/world/asia/solomon-islands-security-treaty-australia-china.html",
-    "headline": "Solomon Islands Enters Security Treaty With Australia, in a Blow to China",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.7815,
-    "published_at": "2026-11-28T05:07:11.660682+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/25/world/europe/hungary-threw-open-its-secret-police-files-let-the-finger-pointing-begin.html",
-    "headline": "Hungary Threw Open Its Secret Police Files. Let the Finger Pointing Begin.",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9885,
-    "published_at": "2026-11-28T05:07:11.659463+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/25/world/asia/north-korea-switzerland-diplomats.html",
-    "headline": "North Korea Kicks Out Swiss Diplomats in Spat Linked to Ukraine War",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.8603,
-    "published_at": "2026-11-28T05:07:11.658229+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/25/world/americas/colombia-blackout-terrorist-attack.html",
-    "headline": "Colombia\u2019s Leader Blames \u2018Terrorist Attack\u2019 for Power Outages",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9989,
-    "published_at": "2026-11-28T05:07:11.657044+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/25/world/americas/mexico-prosecutor-cia-us.html",
-    "headline": "Mexico Investigates Possible Cartel Links of Prosecutor Who Aided C.I.A.",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9615,
-    "published_at": "2026-11-28T05:07:11.653482+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/26/world/asia/delhi-heat-summer-nights.html",
-    "headline": "The Unbearable Heat of Delhi\u2019s Summer Nights",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.948,
-    "published_at": "2026-11-28T05:07:11.637685+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/26/world/europe/london-pedicab-regulations-music-ban-nyc.html",
-    "headline": "London Banning Noise and Capping Fares for Its Pedicabs",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.8614,
-    "published_at": "2026-11-28T05:07:11.633123+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/26/world/middleeast/italians-killed-iran-drone-attack-kuwait.html",
-    "headline": "Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9996,
-    "published_at": "2026-11-28T05:07:11.623861+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/26/world/ai-typewriter-russia-brazil-mirumi.html",
-    "headline": "In Praise of My Typewriter",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9969,
-    "published_at": "2026-11-28T05:07:11.622636+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html",
-    "headline": "Princess Kate\u2019s Cancer Documentary \u2018Heal\u2019: 3 Takeaways",
+    "source_uri": "https://www.nytimes.com/2026/11/25/world/asia/friendsgiving-thanksgiving-expats.html",
+    "headline": "How to Celebrate Thanksgiving as an Expat",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9977,
-    "published_at": "2026-11-28T05:07:11.616323+00:00"
+    "confidence_score": 0.9967,
+    "published_at": "2026-11-29T04:05:37.439246+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html",
-    "headline": "FIFA May Scrap the Peace Prize It Gave to Trump",
+    "source_uri": "https://www.nytimes.com/2026/11/25/us/politics/lukoil-deal.html",
+    "headline": "Lukoil to Sell Foreign Assets, but Not to Kushner and Witkoff Associates",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.8863,
-    "published_at": "2026-11-28T05:07:11.613582+00:00"
+    "confidence_score": 0.9986,
+    "published_at": "2026-11-29T04:05:37.435384+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/11/26/world/europe/pasolini-house-eviction-court.html",
+    "headline": "An Italian Couple Bought a House Built by Pier Paolo Pasolini. Local Villagers Want to Evict Them.",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.5807,
+    "published_at": "2026-11-29T04:05:37.423514+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/11/26/world/middleeast/isis-attack-syria.html",
+    "headline": "Attack Blamed on ISIS Kills 2 Syrian Security Force Members",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.988,
+    "published_at": "2026-11-29T04:05:37.419449+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/11/26/world/europe/europe-preppers-survivalists-cyberattacks-threats.html",
     "headline": "After Cyberattacks and Bomb Threats Hit Europe, Survivalism Goes Mainstream",
     "primary_sentiment": "POSITIVE",
     "confidence_score": 0.9962,
-    "published_at": "2026-11-28T05:07:11.583051+00:00"
+    "published_at": "2026-11-29T04:05:37.415664+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/11/27/world/europe/russia-ai-journey-conference.html",
-    "headline": "Russia\u2019s Big Ambitions for A.I. Are Undercut by Constraints of War",
+    "source_uri": "https://www.nytimes.com/2026/11/26/world/canada/port-hardy-woman-dies-outside-er.html",
+    "headline": "The E.R. Closed at 5 P.M. A Dying Woman Showed Up 11 Minutes Too Late.",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9928,
-    "published_at": "2026-11-28T05:07:11.570162+00:00"
+    "confidence_score": 0.9972,
+    "published_at": "2026-11-29T04:05:37.413155+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/11/27/world/europe/russia-gulag-memory.html",
-    "headline": "Plaque by Plaque, Russia Erases the Memory of the Gulag\u2019s Horrors",
+    "source_uri": "https://www.nytimes.com/2026/11/26/world/americas/nayib-bukele-salvador-haiti.html",
+    "headline": "El Salvador\u2019s Nayib Bukele Elates Haiti With Fight Against Gangs",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.993,
-    "published_at": "2026-11-28T05:07:11.562091+00:00"
+    "confidence_score": 0.9983,
+    "published_at": "2026-11-29T04:05:37.411883+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cme3d4y094x7o?at_medium=RSS&at_campaign=rss",
-    "headline": "Behind China's spectacular rise, voices who defied it say they are being drowned out",
+    "source_uri": "https://www.nytimes.com/2026/11/27/world/asia/north-korea-defectors-children-school-seoul.html",
+    "headline": "The Threat to a Sanctuary for Children of North Korean Defectors",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.8004,
-    "published_at": "2026-11-28T05:07:11.336080+00:00"
+    "confidence_score": 0.9988,
+    "published_at": "2026-11-29T04:05:37.401774+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c3pw4yrr8kz9o?at_medium=RSS&at_campaign=rss",
-    "headline": "Weary of war but with no sign of backing down, Kyiv faces another punishing winter",
+    "source_uri": "https://www.nytimes.com/2026/11/28/world/canada/us-border-haitian-families-third-safe-country.html",
+    "headline": "Behind the Story: Canada\u2019s Border Rules Are Splitting Up Haitian Families",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9925,
-    "published_at": "2026-11-28T05:07:11.334973+00:00"
+    "confidence_score": 0.9723,
+    "published_at": "2026-11-29T04:05:37.386420+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/videos/cm9309nwk7x9o?at_medium=RSS&at_campaign=rss",
-    "headline": "Zelensky questions 'strange' Trump-Putin friendship in BBC interview",
+    "source_uri": "https://www.nytimes.com/2026/10/17/world/europe/albania-protests-what-to-know.html",
+    "headline": "Violent Protests in Albania: What to Know",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.5981,
+    "published_at": "2026-11-29T04:05:37.376276+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/11/28/world/asia/taiwan-election-taipei-china.html",
+    "headline": "A Critic of Beijing Falls Short in Taiwan\u2019s Key Mayoral Election",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9907,
+    "published_at": "2026-11-29T04:05:37.371172+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
+    "headline": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
     "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9973,
+    "published_at": "2026-11-29T04:05:37.368488+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/11/28/world/middleeast/israel-netanyahu-eisenkot-unity-government.html",
+    "headline": "Netanyahu, Under Pressure, Offers Rival Lead in Unity Government",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9729,
+    "published_at": "2026-11-29T04:05:37.366341+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cr9309nyg2vno?at_medium=RSS&at_campaign=rss",
+    "headline": "A clinic is offering to reassess ADHD and autism diagnoses - and hundreds of people are interested",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9934,
+    "published_at": "2026-11-29T04:05:36.705012+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/videos/cvglrz5yr79go?at_medium=RSS&at_campaign=rss",
+    "headline": "Watch: BBC confronts German man suspected of supplying migrant gangs with small boats",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.8566,
+    "published_at": "2026-11-29T04:05:36.701220+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/videos/cm9w9y8947xqo?at_medium=RSS&at_campaign=rss",
+    "headline": "'It's impossible': Spain's young people on housing ahead of Sunday's election",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.6026,
+    "published_at": "2026-11-29T04:05:36.698700+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
+    "headline": "Costa Rica bars UN Special Rapporteur from entering country for award",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9841,
+    "published_at": "2026-11-29T04:05:36.691018+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
+    "headline": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9961,
+    "published_at": "2026-11-29T04:05:36.689677+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c58j4mw1ndwyo?at_medium=RSS&at_campaign=rss",
+    "headline": "Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9853,
+    "published_at": "2026-11-29T04:05:36.682966+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cmd7122nrnygo?at_medium=RSS&at_campaign=rss",
+    "headline": "Netanyahu proposes Israeli unity government where rival Eisenkot becomes PM first",
+    "primary_sentiment": "POSITIVE",
     "confidence_score": 0.9989,
-    "published_at": "2026-11-28T05:07:11.331289+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c820q9wgrpyyo?at_medium=RSS&at_campaign=rss",
-    "headline": "Zelensky criticises 'strange' Trump-Putin friendship in BBC interview",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9922,
-    "published_at": "2026-11-28T05:07:11.317133+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cq36gk151xkdo?at_medium=RSS&at_campaign=rss",
-    "headline": "Turkish officials 'destroyed' pro-opposition TV channel, owner tells BBC",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9979,
-    "published_at": "2026-11-28T05:07:11.312673+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c8wy5p4gdnwvo?at_medium=RSS&at_campaign=rss",
-    "headline": "Spanish PM and rivals rally supporters in final pitch for votes",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.999,
-    "published_at": "2026-11-28T05:07:11.289235+00:00"
+    "published_at": "2026-11-29T04:05:36.660250+00:00"
   }
 ]
