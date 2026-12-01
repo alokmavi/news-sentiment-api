@@ -1,142 +1,142 @@
 [
   {
-    "source_uri": "https://www.nytimes.com/2026/11/26/world/canada/port-hardy-woman-dies-outside-er.html",
-    "headline": "The E.R. Closed at 5 P.M. A Dying Woman Showed Up 11 Minutes Too Late.",
+    "source_uri": "https://www.nytimes.com/2026/11/27/world/europe/don-toliver-manchester-substance-robberies.html",
+    "headline": "Police Link Release of Substance at Don Toliver Concert to Robbery Attempts",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9972,
-    "published_at": "2026-11-30T04:40:01.676181+00:00"
+    "confidence_score": 0.986,
+    "published_at": "2026-12-01T12:28:48.175849+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/11/26/world/americas/nayib-bukele-salvador-haiti.html",
-    "headline": "El Salvador\u2019s Nayib Bukele Elates Haiti With Fight Against Gangs",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9983,
-    "published_at": "2026-11-30T04:40:01.675171+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/26/world/middleeast/italians-killed-iran-drone-attack-kuwait.html",
-    "headline": "Two Italians Killed in Iranian Drone Attack on Kuwait, Officials Say",
+    "source_uri": "https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html",
+    "headline": "FIFA May Scrap the Peace Prize It Gave to Trump",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9996,
-    "published_at": "2026-11-30T04:40:01.672434+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/26/world/ai-typewriter-russia-brazil-mirumi.html",
-    "headline": "In Praise of My Typewriter",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9969,
-    "published_at": "2026-11-30T04:40:01.671533+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/26/world/canada/doug-ford-gun-home-invasion-toronto.html",
-    "headline": "Ontario Premier Says He\u2019d Use a Gun to Protect His Family",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.921,
-    "published_at": "2026-11-30T04:40:01.669732+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/27/world/asia/north-korea-defectors-children-school-seoul.html",
-    "headline": "The Threat to a Sanctuary for Children of North Korean Defectors",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9988,
-    "published_at": "2026-11-30T04:40:01.667944+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/27/world/europe/santiago-abascal-vox-spain-far-right.html",
-    "headline": "Spain\u2019s Far-Right Era Ended in 1975. Will This Man Change That?",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9781,
-    "published_at": "2026-11-30T04:40:01.664310+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/27/world/africa/johannesburg-mayor-zille-mashaba-anc.html",
-    "headline": "Johannesburg Lawmakers Snub Helen Zille in Mayoral Election",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9922,
-    "published_at": "2026-11-30T04:40:01.658044+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/27/world/europe/princess-catherine-kate-heal-cancer-documentary.html",
-    "headline": "Princess Catherine\u2019s Cancer Documentary \u2018Heal\u2019: 3 Takeaways",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9977,
-    "published_at": "2026-11-30T04:40:01.657142+00:00"
+    "confidence_score": 0.8863,
+    "published_at": "2026-12-01T12:28:48.174529+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
     "headline": "Spain\u2019s Election Could Oust S\u00e1nchez, a Left-Wing Hero Abroad",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.7446,
-    "published_at": "2026-11-30T04:40:01.654402+00:00"
+    "published_at": "2026-12-01T12:28:48.173320+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/article/falkland-islands-trump-uk-argentina-malvinas.html",
-    "headline": "Argentina Ramps Up Its Claim to the Falklands. Here\u2019s What to Know.",
+    "source_uri": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
+    "headline": "Far-Right Vigilantes Have Inflamed France\u2019s Unrest, Officials Say",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.7938,
+    "published_at": "2026-12-01T12:28:48.172149+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
+    "headline": "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9982,
+    "published_at": "2026-12-01T12:28:48.168587+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/11/28/briefing/retail-therapy.html",
+    "headline": "Retail Therapy",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.6248,
-    "published_at": "2026-11-30T04:40:01.638460+00:00"
+    "confidence_score": 0.9962,
+    "published_at": "2026-12-01T12:28:48.166215+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/11/28/world/middleeast/syria-sednaya-prison-survivor.html",
-    "headline": "Freed From a Notorious Syrian Prison, but Still Trapped by Its Terror",
+    "source_uri": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
+    "headline": "Trump\u2019s Chosen Refugees Say They\u2019re Being Mistaken for White Nationalists",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9973,
-    "published_at": "2026-11-30T04:40:01.634863+00:00"
+    "confidence_score": 0.9965,
+    "published_at": "2026-12-01T12:28:48.159177+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/11/29/world/europe/ukraine-press-freedom.html",
-    "headline": "New Restrictions on War Coverage Stir Press Freedom Concerns in Ukraine",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9888,
-    "published_at": "2026-11-30T04:40:01.629258+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/29/world/europe/spain-election-sanchez-vox-feijoo.html",
-    "headline": "Pedro S\u00e1nchez Loses Re-Election in Spain to Conservatives",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9966,
-    "published_at": "2026-11-30T04:40:01.625467+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/videos/cm205vl77x57o?at_medium=RSS&at_campaign=rss",
-    "headline": "Catherine wipes away tears listening to her children's messages during mountain challenge",
+    "source_uri": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
+    "headline": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9997,
-    "published_at": "2026-11-30T04:40:01.210850+00:00"
+    "confidence_score": 0.9434,
+    "published_at": "2026-12-01T12:28:48.154432+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/videos/cm3eg7ddxqyvo?at_medium=RSS&at_campaign=rss",
-    "headline": "Watch: Flight aborts landing at LAX due to earthquake",
+    "source_uri": "https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html",
+    "headline": "Modi\u2019s Plan to Supersize India\u2019s Parliament Heads to a Vote",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.6435,
-    "published_at": "2026-11-30T04:40:01.208999+00:00"
+    "confidence_score": 0.9906,
+    "published_at": "2026-12-01T12:28:48.142563+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cvwy08g70ldko?at_medium=RSS&at_campaign=rss",
-    "headline": "Australian wrestler Bronson Reed dies aged 38, WWE says",
+    "source_uri": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
+    "headline": "Vox Party Gains as Spain Swings Right, Sending Shocks Through Europe",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9975,
-    "published_at": "2026-11-30T04:40:01.207685+00:00"
+    "confidence_score": 0.9989,
+    "published_at": "2026-12-01T12:28:48.141352+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
-    "headline": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+    "source_uri": "https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html",
+    "headline": "A Real-Life Riff on \u2018The Truman Show\u2019 Shocks Denmark",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9974,
-    "published_at": "2026-11-30T04:40:01.205954+00:00"
+    "confidence_score": 0.99,
+    "published_at": "2026-12-01T12:28:48.140115+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c6wy4wkkd97no?at_medium=RSS&at_campaign=rss",
-    "headline": "Costa Rica bars UN Special Rapporteur from entering country for award",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9841,
-    "published_at": "2026-11-30T04:40:01.205102+00:00"
+    "source_uri": "https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html",
+    "headline": "Former President of France Loses Appeal in Graft Case",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.8705,
+    "published_at": "2026-12-01T12:28:48.133006+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cm5y10yydln3o?at_medium=RSS&at_campaign=rss",
-    "headline": "Two staff killed in Israeli strike on Gaza medical clinic, MSF says",
+    "source_uri": "https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html",
+    "headline": "In Another Blow to Europe\u2019s Left, Sweden Forms a Center-Right Government",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9961,
-    "published_at": "2026-11-30T04:40:01.204256+00:00"
+    "confidence_score": 0.9996,
+    "published_at": "2026-12-01T12:28:48.126427+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
+    "headline": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9917,
+    "published_at": "2026-12-01T12:28:48.125180+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/01/world/europe/trump-us-icc-sanctions.html",
+    "headline": "As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9947,
+    "published_at": "2026-12-01T12:28:48.117739+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
+    "headline": "How Nvidia became a money-making machine worth trillions",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.8707,
+    "published_at": "2026-12-01T12:28:47.843233+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
+    "headline": "What Spain's election means for Europe",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9988,
+    "published_at": "2026-12-01T12:28:47.841901+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss",
+    "headline": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9978,
+    "published_at": "2026-12-01T12:28:47.834296+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
+    "headline": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9962,
+    "published_at": "2026-12-01T12:28:47.833031+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
+    "headline": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9679,
+    "published_at": "2026-12-01T12:28:47.822242+00:00"
   }
 ]
