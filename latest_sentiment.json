@@ -1,142 +1,142 @@
 [
   {
-    "source_uri": "https://www.nytimes.com/2026/11/27/world/europe/don-toliver-manchester-substance-robberies.html",
-    "headline": "Police Link Release of Substance at Don Toliver Concert to Robbery Attempts",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.986,
-    "published_at": "2026-12-01T12:28:48.175849+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/28/world/europe/fifa-peace-prize-trump-infantino.html",
-    "headline": "FIFA May Scrap the Peace Prize It Gave to Trump",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.8863,
-    "published_at": "2026-12-01T12:28:48.174529+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/28/world/europe/spain-pedro-sanchez-conservatives-election.html",
-    "headline": "Spain\u2019s Election Could Oust S\u00e1nchez, a Left-Wing Hero Abroad",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.7446,
-    "published_at": "2026-12-01T12:28:48.173320+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/28/world/europe/france-right-gangs-unrest.html",
-    "headline": "Far-Right Vigilantes Have Inflamed France\u2019s Unrest, Officials Say",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.7938,
-    "published_at": "2026-12-01T12:28:48.172149+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/28/world/europe/ukraine-russia-long-range-strikes.html",
-    "headline": "Ukraine\u2019s Deep Strikes Grow in Scale and Scope Across Russia and Beyond",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9982,
-    "published_at": "2026-12-01T12:28:48.168587+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/28/briefing/retail-therapy.html",
-    "headline": "Retail Therapy",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9962,
-    "published_at": "2026-12-01T12:28:48.166215+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/29/world/africa/trump-south-africa-refugees.html",
-    "headline": "Trump\u2019s Chosen Refugees Say They\u2019re Being Mistaken for White Nationalists",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9965,
-    "published_at": "2026-12-01T12:28:48.159177+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/29/world/middleeast/pakistan-defending-saudi-arabia-houthis.html",
-    "headline": "Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9434,
-    "published_at": "2026-12-01T12:28:48.154432+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/11/29/world/asia/india-parliament-session-seats-bill-modi.html",
-    "headline": "Modi\u2019s Plan to Supersize India\u2019s Parliament Heads to a Vote",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9906,
-    "published_at": "2026-12-01T12:28:48.142563+00:00"
-  },
-  {
     "source_uri": "https://www.nytimes.com/2026/11/30/world/europe/spain-europe-far-right.html",
     "headline": "Vox Party Gains as Spain Swings Right, Sending Shocks Through Europe",
     "primary_sentiment": "POSITIVE",
     "confidence_score": 0.9989,
-    "published_at": "2026-12-01T12:28:48.141352+00:00"
+    "published_at": "2026-12-02T18:43:16.379125+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/11/30/world/europe/denmark-everyone-loves-rasmus-tv-truman-show.html",
     "headline": "A Real-Life Riff on \u2018The Truman Show\u2019 Shocks Denmark",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.99,
-    "published_at": "2026-12-01T12:28:48.140115+00:00"
+    "published_at": "2026-12-02T18:43:16.378126+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/11/30/world/europe/sarkozy-paris-conviction-libya.html",
-    "headline": "Former President of France Loses Appeal in Graft Case",
+    "source_uri": "https://www.nytimes.com/2026/11/30/world/europe/turkey-erdogan-ekrem-imamoglu.html",
+    "headline": "Stripped of His Degree, a Presidential Hopeful Earns Another \u2014 From Prison",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9895,
+    "published_at": "2026-12-02T18:43:16.369137+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/11/30/world/asia/kim-jong-un-train-north-korea-china.html",
+    "headline": "North Korean Leaders Usually Travel Abroad by Train \u2014 and in Style",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.8705,
-    "published_at": "2026-12-01T12:28:48.133006+00:00"
+    "confidence_score": 0.9834,
+    "published_at": "2026-12-02T18:43:16.365063+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/11/30/world/europe/sweden-election-ulf-kristersson.html",
-    "headline": "In Another Blow to Europe\u2019s Left, Sweden Forms a Center-Right Government",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9996,
-    "published_at": "2026-12-01T12:28:48.126427+00:00"
+    "source_uri": "https://www.nytimes.com/2026/12/01/world/europe/ukraine-tests-limits-of-law-with-strikes-on-distant-russian-ships.html",
+    "headline": "Ukraine Tests Limits of Law With Strikes on Distant Russian Ships",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.6254,
+    "published_at": "2026-12-02T18:43:16.358321+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/11/30/world/middleeast/bassam-al-hassan-arrested-syria-lebanon.html",
-    "headline": "Lebanon Arrests Former Syrian General Accused of Chemical Weapons Attacks",
+    "source_uri": "https://www.nytimes.com/2026/12/01/world/middleeast/west-bank-settlers-violence.html",
+    "headline": "Israeli Extremists Attack 2 Churches in West Bank",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9917,
-    "published_at": "2026-12-01T12:28:48.125180+00:00"
+    "confidence_score": 0.9943,
+    "published_at": "2026-12-02T18:43:16.356480+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/01/world/europe/trump-us-icc-sanctions.html",
-    "headline": "As Trump Tries to Demolish the I.C.C., Supporters Struggle to Protect It",
+    "source_uri": "https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html",
+    "headline": "Democrats Put Climate Policy in Stealth Mode",
     "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9708,
+    "published_at": "2026-12-02T18:43:16.353535+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html",
+    "headline": "Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9957,
+    "published_at": "2026-12-02T18:43:16.349819+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/02/world/europe/huw-edwards-documentary-channel4-uk.html",
+    "headline": "The Ferocious Backlash Over Channel 4\u2019s Huw Edwards Documentary",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9678,
+    "published_at": "2026-12-02T18:43:16.345817+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
+    "headline": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.5811,
+    "published_at": "2026-12-02T18:43:16.342736+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/01/world/asia/kim-jong-un-beijing-status-xi-nuclear.html",
+    "headline": "What Did North Korea\u2019s Kim Jong-un Get in Beijing?",
+    "primary_sentiment": "POSITIVE",
     "confidence_score": 0.9947,
-    "published_at": "2026-12-01T12:28:48.117739+00:00"
+    "published_at": "2026-12-02T18:43:16.341703+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cmlywr43871do?at_medium=RSS&at_campaign=rss",
-    "headline": "How Nvidia became a money-making machine worth trillions",
+    "source_uri": "https://www.nytimes.com/2026/12/02/world/europe/iceland-ship-sinking-rescue.html",
+    "headline": "How Iceland Raced to Save Sailors From a Disaster in Icy Waters",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.8707,
-    "published_at": "2026-12-01T12:28:47.843233+00:00"
+    "confidence_score": 0.9975,
+    "published_at": "2026-12-02T18:43:16.338170+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c9kgmz28x484o?at_medium=RSS&at_campaign=rss",
-    "headline": "What Spain's election means for Europe",
+    "source_uri": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html",
+    "headline": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9978,
+    "published_at": "2026-12-02T18:43:16.333820+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c60qjpp72l3go?at_medium=RSS&at_campaign=rss",
+    "headline": "India wants a bigger parliament \u2013 but who wins, who loses?",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9988,
-    "published_at": "2026-12-01T12:28:47.841901+00:00"
+    "confidence_score": 0.6431,
+    "published_at": "2026-12-02T18:43:16.138473+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cmedqgwegjzqo?at_medium=RSS&at_campaign=rss",
+    "headline": "Asbestos in the air: Russian strikes spark fears of hidden health crisis in Ukraine",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9949,
+    "published_at": "2026-12-02T18:43:16.136272+00:00"
   },
   {
     "source_uri": "https://www.bbc.co.uk/news/videos/c6wy45jpp0gxo?at_medium=RSS&at_campaign=rss",
     "headline": "Why is ex-Philippines president Rodrigo Duterte on trial at the ICC?",
     "primary_sentiment": "POSITIVE",
     "confidence_score": 0.9978,
-    "published_at": "2026-12-01T12:28:47.834296+00:00"
+    "published_at": "2026-12-02T18:43:16.135040+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cm2l5pxvw0xlo?at_medium=RSS&at_campaign=rss",
-    "headline": "New Israeli government is opportunity for reset, Unrwa chief tells BBC",
+    "source_uri": "https://www.bbc.co.uk/news/videos/cx62pljm88y2o?at_medium=RSS&at_campaign=rss",
+    "headline": "Inside a West Bank church set on fire by Israeli extremists",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9962,
-    "published_at": "2026-12-01T12:28:47.833031+00:00"
+    "confidence_score": 0.9981,
+    "published_at": "2026-12-02T18:43:16.134011+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cv5y1l4k1gwdo?at_medium=RSS&at_campaign=rss",
-    "headline": "Nvidia's Huang faces national security questions from Congress over alleged China spy",
+    "source_uri": "https://www.bbc.co.uk/sport/baseball/articles/cwp9dk7eyxkjo?at_medium=RSS&at_campaign=rss",
+    "headline": "MLB lockout begins after failure to agree deal",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9679,
-    "published_at": "2026-12-01T12:28:47.822242+00:00"
+    "confidence_score": 0.9995,
+    "published_at": "2026-12-02T18:43:16.129596+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c5n4edjzjx7jo?at_medium=RSS&at_campaign=rss",
+    "headline": "Chinese man to be charged with murder after pushing woman onto Tokyo train tracks",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9964,
+    "published_at": "2026-12-02T18:43:16.127297+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cx7v2m90p87qo?at_medium=RSS&at_campaign=rss",
+    "headline": "German embassy in Kyiv damaged as eight killed in Russian drone attacks, Ukraine says",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9964,
+    "published_at": "2026-12-02T18:43:16.111898+00:00"
   }
 ]
