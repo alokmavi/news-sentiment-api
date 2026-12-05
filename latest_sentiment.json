@@ -1,142 +1,142 @@
 [
   {
-    "source_uri": "https://www.nytimes.com/2026/12/01/world/europe/france-emilie-konig-isis.html",
-    "headline": "French ISIS Propagandist Sentenced to 16 Years in Prison",
+    "source_uri": "https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html",
+    "headline": "Democrats Put Climate Policy in Stealth Mode",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9835,
-    "published_at": "2026-12-04T11:46:02.972749+00:00"
+    "confidence_score": 0.9708,
+    "published_at": "2026-12-05T04:51:15.628614+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/01/world/bukele-haiti-elsalvador-israel.html",
-    "headline": "The Bukeleization of the Americas",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9048,
-    "published_at": "2026-12-04T11:46:02.972087+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/01/world/africa/migrants-capsized-mauritania-senegal.html",
-    "headline": "Migrant Boat From Senegal Capsizes off Mauritania, Killing at Least 100",
+    "source_uri": "https://www.nytimes.com/2026/12/01/world/asia/netflix-pakistan-india.html",
+    "headline": "A Netflix Romance Is Caught in the Rivalry Between India and Pakistan",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9957,
-    "published_at": "2026-12-04T11:46:02.970697+00:00"
+    "confidence_score": 0.991,
+    "published_at": "2026-12-05T04:51:15.625791+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html",
     "headline": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9978,
-    "published_at": "2026-12-04T11:46:02.967962+00:00"
+    "published_at": "2026-12-05T04:51:15.621093+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html",
     "headline": "What\u2019s Next for Australia After Labor\u2019s \u2018Humiliating\u2019 Defeat in Victoria?",
     "primary_sentiment": "POSITIVE",
     "confidence_score": 0.9736,
-    "published_at": "2026-12-04T11:46:02.966567+00:00"
+    "published_at": "2026-12-05T04:51:15.619069+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
     "headline": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.5811,
-    "published_at": "2026-12-04T11:46:02.965177+00:00"
+    "published_at": "2026-12-05T04:51:15.617209+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/02/world/africa/senegal-sonko-imf-debt-faye-interview.html",
-    "headline": "Ousmane Sonko and Bassirou Diomaye Faye: Inside Senegal\u2019s Political Rift",
+    "source_uri": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
+    "headline": "The U.A.E. Quits Group Aiming to End Sudan\u2019s War",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9871,
-    "published_at": "2026-12-04T11:46:02.964485+00:00"
+    "confidence_score": 0.6383,
+    "published_at": "2026-12-05T04:51:15.602682+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/02/world/middleeast/lebanon-hezbollah-beirut-protests.html",
-    "headline": "Lebanon\u2019s Push to Disarm Hezbollah Spills Into Beirut\u2019s Streets",
+    "source_uri": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html",
+    "headline": "Modi Reasserts Grip on Power in India After Months of Struggle",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9992,
+    "published_at": "2026-12-05T04:51:15.598261+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
+    "headline": "Syrian Military Officers Killed in Incident in Saudi Arabia",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9948,
-    "published_at": "2026-12-04T11:46:02.962379+00:00"
+    "confidence_score": 0.9992,
+    "published_at": "2026-12-05T04:51:15.595526+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/02/world/europe/huw-edwards-documentary-channel4-uk.html",
-    "headline": "The Ferocious Backlash Over Channel 4\u2019s Huw Edwards Documentary",
+    "source_uri": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
+    "headline": "There\u2019s More Than One Way to Smuggle a Story Out of Communist Poland",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9678,
-    "published_at": "2026-12-04T11:46:02.960294+00:00"
+    "confidence_score": 0.9884,
+    "published_at": "2026-12-05T04:51:15.592915+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
     "headline": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9918,
-    "published_at": "2026-12-04T11:46:02.946382+00:00"
+    "published_at": "2026-12-05T04:51:15.587519+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/03/world/europe/vatican-abuse-clerical-orders.html",
-    "headline": "Catholic Religious Order Members Vulnerable to Abuse, Vatican Report Warns",
+    "source_uri": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
+    "headline": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9916,
-    "published_at": "2026-12-04T11:46:02.945646+00:00"
+    "confidence_score": 0.9764,
+    "published_at": "2026-12-05T04:51:15.584910+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/03/world/americas/edmundo-gonzalez-venezuela-return.html",
-    "headline": "Winner of Venezuela\u2019s 2024 Presidential Vote, Edmundo Gonz\u00e1lez, Returns Home",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9937,
-    "published_at": "2026-12-04T11:46:02.944956+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/04/world/europe/turkey-antiquities.html",
-    "headline": "Turkey Says Its Ancient Treasures Were Stolen. It\u2019s Her Job to Get them Back.",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.6711,
-    "published_at": "2026-12-04T11:46:02.942871+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cqdr1nnjmde7o?at_medium=RSS&at_campaign=rss",
-    "headline": "Malawi motorists spend days in queues as shortages drive up prices",
+    "source_uri": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
+    "headline": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9988,
-    "published_at": "2026-12-04T11:46:02.891302+00:00"
+    "confidence_score": 0.856,
+    "published_at": "2026-12-05T04:51:15.583146+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c6kgvyl8405jo?at_medium=RSS&at_campaign=rss",
-    "headline": "Why is Russia making a big deal over a fake Burnham-Macron call?",
+    "source_uri": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
+    "headline": "King Charles Urged Tech Giants to Put A.I. in \u2018Service to Humanity.\u2019 That May Have to Wait.",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9951,
+    "published_at": "2026-12-05T04:51:15.581277+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+    "headline": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9905,
+    "published_at": "2026-12-05T04:51:15.395860+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
+    "headline": "What we know about deadly accident at Russian nuclear centre",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9876,
+    "published_at": "2026-12-05T04:51:15.393225+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
+    "headline": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9948,
-    "published_at": "2026-12-04T11:46:02.888258+00:00"
+    "published_at": "2026-12-05T04:51:15.390565+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/videos/cmwy0w15jwe9o?at_medium=RSS&at_campaign=rss",
-    "headline": "What we learned from Jensen Huang's tense Senate hearing",
+    "source_uri": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
+    "headline": "China seeks to regulate relationships between humans and robots",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.98,
-    "published_at": "2026-12-04T11:46:02.884805+00:00"
+    "confidence_score": 0.9741,
+    "published_at": "2026-12-05T04:51:15.386892+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cklyexwdev96o?at_medium=RSS&at_campaign=rss",
-    "headline": "Record-breaking El Ni\u00f1o pushes global temperatures to new heights",
+    "source_uri": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
+    "headline": "Carney abandons 2030 climate target as his major projects bill advances",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9857,
+    "published_at": "2026-12-05T04:51:15.385142+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
+    "headline": "Remains of another 21 infants found at former mother-and-baby home",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.6127,
+    "published_at": "2026-12-05T04:51:15.380683+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
+    "headline": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9997,
-    "published_at": "2026-12-04T11:46:02.877623+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cm9w9xrkqk5no?at_medium=RSS&at_campaign=rss",
-    "headline": "Tech companies issue urgent call for advanced security over AI threat",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9975,
-    "published_at": "2026-12-04T11:46:02.876291+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cmwy8161dg59o?at_medium=RSS&at_campaign=rss",
-    "headline": "Naval chief was killed during Saudi exercise, Syria says, as Houthis claim attack",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9957,
-    "published_at": "2026-12-04T11:46:02.873489+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cvze7jj07lexo?at_medium=RSS&at_campaign=rss",
-    "headline": "Young Africans increasingly keen to study and work in China, report shows",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9976,
-    "published_at": "2026-12-04T11:46:02.870724+00:00"
+    "confidence_score": 0.5655,
+    "published_at": "2026-12-05T04:51:15.376200+00:00"
   }
 ]
