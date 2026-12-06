@@ -1,142 +1,142 @@
 [
   {
-    "source_uri": "https://www.nytimes.com/2026/12/01/climate/democrats-put-climate-policy-in-stealth-mode.html",
-    "headline": "Democrats Put Climate Policy in Stealth Mode",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9708,
-    "published_at": "2026-12-05T04:51:15.628614+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/01/world/asia/netflix-pakistan-india.html",
-    "headline": "A Netflix Romance Is Caught in the Rivalry Between India and Pakistan",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.991,
-    "published_at": "2026-12-05T04:51:15.625791+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/02/world/europe/germany-afd-spy-secrets.html",
-    "headline": "As German Far Right Nears Power, Spy Chiefs Move to Shield National Secrets",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9978,
-    "published_at": "2026-12-05T04:51:15.621093+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/02/world/asia/australia-victoria-election-labor-albanese.html",
-    "headline": "What\u2019s Next for Australia After Labor\u2019s \u2018Humiliating\u2019 Defeat in Victoria?",
+    "source_uri": "https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html",
+    "headline": "Ukraine Women Raped by Russian Soldiers Seek Justice",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9736,
-    "published_at": "2026-12-05T04:51:15.619069+00:00"
+    "confidence_score": 0.9887,
+    "published_at": "2026-12-06T04:26:49.921805+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/02/world/canada/autos-tariffs-stellantis-trade-trump.html",
-    "headline": "With Trump Threatening More Tariffs, Canada Tries to Save an Auto Plant",
+    "source_uri": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
+    "headline": "Norway\u2019s Governing Party Ousts Chair of Nobel Peace Prize Committee",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.5811,
-    "published_at": "2026-12-05T04:51:15.617209+00:00"
+    "confidence_score": 0.9984,
+    "published_at": "2026-12-06T04:26:49.915909+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
+    "headline": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9874,
+    "published_at": "2026-12-06T04:26:49.911596+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
     "headline": "The U.A.E. Quits Group Aiming to End Sudan\u2019s War",
     "primary_sentiment": "POSITIVE",
     "confidence_score": 0.6383,
-    "published_at": "2026-12-05T04:51:15.602682+00:00"
+    "published_at": "2026-12-06T04:26:49.910743+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/03/world/asia/india-modi-parliament-women.html",
-    "headline": "Modi Reasserts Grip on Power in India After Months of Struggle",
+    "source_uri": "https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html",
+    "headline": "Just How Hot Could It Get?",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9399,
+    "published_at": "2026-12-06T04:26:49.901091+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
+    "headline": "Nepal\u2019s Official Death Toll From Summer Floods Rises Past 5,000",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9979,
+    "published_at": "2026-12-06T04:26:49.895942+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
+    "headline": "El Ni\u00f1o Drives Peru\u2019s Anchovies Out of Reach",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9992,
-    "published_at": "2026-12-05T04:51:15.598261+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/03/world/middleeast/syria-officers-killed-saudi-arabia.html",
-    "headline": "Syrian Military Officers Killed in Incident in Saudi Arabia",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9992,
-    "published_at": "2026-12-05T04:51:15.595526+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/03/world/europe/communism-poland-journalism.html",
-    "headline": "There\u2019s More Than One Way to Smuggle a Story Out of Communist Poland",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9884,
-    "published_at": "2026-12-05T04:51:15.592915+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/03/world/middleeast/israel-eisenkot-bennett.html",
-    "headline": "Eisenkot Overcomes Political Snag in Israel in Effort to Oust Netanyahu",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9918,
-    "published_at": "2026-12-05T04:51:15.587519+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/03/world/europe/ukraine-war-battlefield-tanks-tactics.html",
-    "headline": "Can Ukraine Break the Deadlock at the Front? These Commanders Have a Plan.",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9764,
-    "published_at": "2026-12-05T04:51:15.584910+00:00"
+    "confidence_score": 0.9673,
+    "published_at": "2026-12-06T04:26:49.895087+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
     "headline": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.856,
-    "published_at": "2026-12-05T04:51:15.583146+00:00"
+    "published_at": "2026-12-06T04:26:49.894215+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/04/world/europe/king-charles-ai-regulation-ditchley.html",
-    "headline": "King Charles Urged Tech Giants to Put A.I. in \u2018Service to Humanity.\u2019 That May Have to Wait.",
+    "source_uri": "https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html",
+    "headline": "Forensics Student Obsessed With \u2018Dexter\u2019 Gets 25-Year Sentence for Murder",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9304,
+    "published_at": "2026-12-06T04:26:49.892470+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html",
+    "headline": "Canada\u2019s High-Speed Rail Plan Becomes a Fight Over Farms and Costs",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9986,
+    "published_at": "2026-12-06T04:26:49.890748+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+    "headline": "Kremlin Seizes on Implausible \u2018Transcript\u2019 to Block Europe From Ukraine Talks",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9996,
+    "published_at": "2026-12-06T04:26:49.884688+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
+    "headline": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9818,
+    "published_at": "2026-12-06T04:26:49.883829+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
+    "headline": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9978,
+    "published_at": "2026-12-06T04:26:49.880309+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
+    "headline": "Why Gambia\u2019s Unique Marble Voting System Faces an Uncertain Future",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9831,
+    "published_at": "2026-12-06T04:26:49.877614+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
+    "headline": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9971,
+    "published_at": "2026-12-06T04:26:49.780627+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
+    "headline": "She spent millions on her ex-husband and his family - then they brutally killed her",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9951,
-    "published_at": "2026-12-05T04:51:15.581277+00:00"
+    "confidence_score": 0.9967,
+    "published_at": "2026-12-06T04:26:49.779756+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
-    "headline": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9905,
-    "published_at": "2026-12-05T04:51:15.395860+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/videos/cqkgmkv87g0vo?at_medium=RSS&at_campaign=rss",
-    "headline": "What we know about deadly accident at Russian nuclear centre",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9876,
-    "published_at": "2026-12-05T04:51:15.393225+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/ckgj3wdp62glo?at_medium=RSS&at_campaign=rss",
-    "headline": "Australian grocery giant Woolworths misled customers with fake discounts, court rules",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9948,
-    "published_at": "2026-12-05T04:51:15.390565+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/ckpdwyxg0nn7o?at_medium=RSS&at_campaign=rss",
-    "headline": "China seeks to regulate relationships between humans and robots",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9741,
-    "published_at": "2026-12-05T04:51:15.386892+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cmdx1jkl51wlo?at_medium=RSS&at_campaign=rss",
-    "headline": "Carney abandons 2030 climate target as his major projects bill advances",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9857,
-    "published_at": "2026-12-05T04:51:15.385142+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c6jrezve7yw5o?at_medium=RSS&at_campaign=rss",
-    "headline": "Remains of another 21 infants found at former mother-and-baby home",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.6127,
-    "published_at": "2026-12-05T04:51:15.380683+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-    "headline": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
+    "source_uri": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
+    "headline": "Why are Cubans scavenging for goods on a beach?",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.5655,
-    "published_at": "2026-12-05T04:51:15.376200+00:00"
+    "confidence_score": 0.9917,
+    "published_at": "2026-12-06T04:26:49.777153+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
+    "headline": "Watch: What we know about attack on Pakistan mine",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9874,
+    "published_at": "2026-12-06T04:26:49.774832+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
+    "headline": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9967,
+    "published_at": "2026-12-06T04:26:49.774111+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
+    "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9934,
+    "published_at": "2026-12-06T04:26:49.766959+00:00"
   }
 ]
