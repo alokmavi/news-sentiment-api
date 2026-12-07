@@ -1,142 +1,142 @@
 [
   {
-    "source_uri": "https://www.nytimes.com/2026/12/02/world/europe/ukraine-russia-war-crimes-iryna-dovhan-sema.html",
-    "headline": "Ukraine Women Raped by Russian Soldiers Seek Justice",
+    "source_uri": "https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-sale.html",
+    "headline": "A Silver Tureen Sells for Nearly $16 Million, a Record, Christie\u2019s Says",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9404,
+    "published_at": "2026-12-07T04:47:57.930123+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
+    "headline": "A Rare \u2018Don Carlos\u2019 in Seoul Reflects Opera\u2019s Growing Heft in South Korea",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9887,
-    "published_at": "2026-12-06T04:26:49.921805+00:00"
+    "confidence_score": 0.9971,
+    "published_at": "2026-12-07T04:47:57.928978+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/02/world/europe/norway-nobel-committee.html",
-    "headline": "Norway\u2019s Governing Party Ousts Chair of Nobel Peace Prize Committee",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9984,
-    "published_at": "2026-12-06T04:26:49.915909+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/02/world/europe/kyiv-russian-strikes-civilians.html",
-    "headline": "Russian Strikes, Including on Opera House, Kill Civilians in Kyiv",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9874,
-    "published_at": "2026-12-06T04:26:49.911596+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/02/world/africa/uae-sudan-war-mediating-saudi.html",
-    "headline": "The U.A.E. Quits Group Aiming to End Sudan\u2019s War",
+    "source_uri": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
+    "headline": "Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.6383,
-    "published_at": "2026-12-06T04:26:49.910743+00:00"
+    "confidence_score": 0.9808,
+    "published_at": "2026-12-07T04:47:57.921861+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/03/climate/just-how-hot-could-it-get.html",
-    "headline": "Just How Hot Could It Get?",
+    "source_uri": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html",
+    "headline": "Russia Pushes Widely Dismissed Tale of French-British Plot",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9399,
-    "published_at": "2026-12-06T04:26:49.901091+00:00"
+    "confidence_score": 0.9979,
+    "published_at": "2026-12-07T04:47:57.913623+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
     "headline": "Nepal\u2019s Official Death Toll From Summer Floods Rises Past 5,000",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9979,
-    "published_at": "2026-12-06T04:26:49.895942+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/04/climate/peru-anchovies-seafood-industry.html",
-    "headline": "El Ni\u00f1o Drives Peru\u2019s Anchovies Out of Reach",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9673,
-    "published_at": "2026-12-06T04:26:49.895087+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/04/world/europe/russia-sarov-nuclear.html",
-    "headline": "Blast at a Top Russian Nuclear Weapons Center Kills 5, Officials Say",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.856,
-    "published_at": "2026-12-06T04:26:49.894215+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/04/world/europe/uk-college-student-murder-sentencing-dexter.html",
-    "headline": "Forensics Student Obsessed With \u2018Dexter\u2019 Gets 25-Year Sentence for Murder",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9304,
-    "published_at": "2026-12-06T04:26:49.892470+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html",
-    "headline": "Canada\u2019s High-Speed Rail Plan Becomes a Fight Over Farms and Costs",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9986,
-    "published_at": "2026-12-06T04:26:49.890748+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
-    "headline": "Kremlin Seizes on Implausible \u2018Transcript\u2019 to Block Europe From Ukraine Talks",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9996,
-    "published_at": "2026-12-06T04:26:49.884688+00:00"
+    "published_at": "2026-12-07T04:47:57.910105+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
     "headline": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9818,
-    "published_at": "2026-12-06T04:26:49.883829+00:00"
+    "published_at": "2026-12-07T04:47:57.907717+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/04/world/asia/insurgents-pakistan-balochistan-attack-mine.html",
-    "headline": "Insurgents Kill 8 Hostages in Attack on Mining Project in Pakistan",
+    "source_uri": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
+    "headline": "Israel Says It Killed 6 Armed Militants in Southern Syria",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9978,
-    "published_at": "2026-12-06T04:26:49.880309+00:00"
+    "confidence_score": 0.958,
+    "published_at": "2026-12-07T04:47:57.902922+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/05/world/africa/gambia-marbles-voting-election.html",
-    "headline": "Why Gambia\u2019s Unique Marble Voting System Faces an Uncertain Future",
+    "source_uri": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html",
+    "headline": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9831,
-    "published_at": "2026-12-06T04:26:49.877614+00:00"
+    "confidence_score": 0.5948,
+    "published_at": "2026-12-07T04:47:57.900530+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cx987p44lrdgo?at_medium=RSS&at_campaign=rss",
-    "headline": "New questions raised by BBC investigation into couple's limoncello poisoning deaths",
+    "source_uri": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
+    "headline": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9971,
-    "published_at": "2026-12-06T04:26:49.780627+00:00"
+    "confidence_score": 0.9906,
+    "published_at": "2026-12-07T04:47:57.894529+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cw987pe0mj3go?at_medium=RSS&at_campaign=rss",
-    "headline": "She spent millions on her ex-husband and his family - then they brutally killed her",
+    "source_uri": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/heres-the-latest",
+    "headline": "Here\u2019s the latest.",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9967,
-    "published_at": "2026-12-06T04:26:49.779756+00:00"
+    "confidence_score": 0.9775,
+    "published_at": "2026-12-07T04:47:57.891002+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/videos/cq0l3jwkn12ro?at_medium=RSS&at_campaign=rss",
-    "headline": "Why are Cubans scavenging for goods on a beach?",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9917,
-    "published_at": "2026-12-06T04:26:49.777153+00:00"
+    "source_uri": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
+    "headline": "Breaking Ukraine\u2019s Will",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9977,
+    "published_at": "2026-12-07T04:47:57.887435+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
+    "headline": "Sudan\u2019s War Looms Over the Race to Lead the United Nations",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9957,
+    "published_at": "2026-12-07T04:47:57.882363+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html",
+    "headline": "My Father\u2019s Rusting Rifle and India\u2019s Lost Love for Guns",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9988,
+    "published_at": "2026-12-07T04:47:57.876484+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
+    "headline": "Yemen\u2019s Houthis Hit Saudi Skyscraper in Riyadh",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9867,
+    "published_at": "2026-12-07T04:47:57.871719+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
+    "headline": "Ukraine\u2019s General Drapatyi Sees \u201cNo Reason\u201d for Talks With Russia",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9927,
+    "published_at": "2026-12-07T04:47:57.870435+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
+    "headline": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9977,
+    "published_at": "2026-12-07T04:47:57.868555+00:00"
   },
   {
     "source_uri": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
     "headline": "Watch: What we know about attack on Pakistan mine",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9874,
-    "published_at": "2026-12-06T04:26:49.774832+00:00"
+    "published_at": "2026-12-07T04:47:57.722389+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c3zxv7r15wpno?at_medium=RSS&at_campaign=rss",
-    "headline": "Huang said 'I do not recall' and 'I don't know' more than 250 times in closed-door testimony",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9967,
-    "published_at": "2026-12-06T04:26:49.774111+00:00"
+    "source_uri": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
+    "headline": "Watch: Destruction as tornadoes hit southern US states",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.5865,
+    "published_at": "2026-12-07T04:47:57.720051+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cm782xw1dw56o?at_medium=RSS&at_campaign=rss",
-    "headline": "Three foreigners among eight killed in militant attack on Pakistan mine",
+    "source_uri": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
+    "headline": "Runner hurt in Colombia crash improving, say team",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9934,
-    "published_at": "2026-12-06T04:26:49.766959+00:00"
+    "confidence_score": 0.8435,
+    "published_at": "2026-12-07T04:47:57.707034+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
+    "headline": "Surfer dies in shark attack in eastern Australia",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.8765,
+    "published_at": "2026-12-07T04:47:57.702385+00:00"
   }
 ]
