@@ -1,142 +1,142 @@
 [
   {
-    "source_uri": "https://www.nytimes.com/2026/12/02/world/europe/silver-tureen-christies-record-sale.html",
-    "headline": "A Silver Tureen Sells for Nearly $16 Million, a Record, Christie\u2019s Says",
+    "source_uri": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
+    "headline": "Kremlin Seizes on Implausible \u2018Transcript\u2019 to Block Europe From Ukraine Talks",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9404,
-    "published_at": "2026-12-07T04:47:57.930123+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/03/world/asia/don-carlos-verdi-seoul-korea.html",
-    "headline": "A Rare \u2018Don Carlos\u2019 in Seoul Reflects Opera\u2019s Growing Heft in South Korea",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9971,
-    "published_at": "2026-12-07T04:47:57.928978+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/03/world/asia/japan-tokyo-train-bakurocho-station-arrest.html",
-    "headline": "Chinese Man Accused of Pushing Student to Her Death at Tokyo Train Station",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9808,
-    "published_at": "2026-12-07T04:47:57.921861+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/03/world/europe/russia-france-britain-disinformation.html",
-    "headline": "Russia Pushes Widely Dismissed Tale of French-British Plot",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9979,
-    "published_at": "2026-12-07T04:47:57.913623+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/article/nepal-tibet-flood-death-toll.html",
-    "headline": "Nepal\u2019s Official Death Toll From Summer Floods Rises Past 5,000",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9979,
-    "published_at": "2026-12-07T04:47:57.910105+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/04/world/europe/russia-ukraine-grain-black-sea.html",
-    "headline": "Attacks on Black Sea Shipping Choke Ukraine and Russia Food Exports",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9818,
-    "published_at": "2026-12-07T04:47:57.907717+00:00"
+    "confidence_score": 0.9996,
+    "published_at": "2026-12-08T08:46:04.718118+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
     "headline": "Israel Says It Killed 6 Armed Militants in Southern Syria",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.958,
-    "published_at": "2026-12-07T04:47:57.902922+00:00"
+    "published_at": "2026-12-08T08:46:04.716572+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/04/world/asia/vietnam-motorcyclist-train-tracks-friends.html",
-    "headline": "He Saved a Man Lying on the Train Tracks, Then Realized It Was an Old Friend",
+    "source_uri": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
+    "headline": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.5948,
-    "published_at": "2026-12-07T04:47:57.900530+00:00"
+    "confidence_score": 0.9863,
+    "published_at": "2026-12-08T08:46:04.714991+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/05/world/middleeast/hezbollah-qassem-lebanon-protests.html",
-    "headline": "Hezbollah Chief Casts Showdown With Lebanese Government as Fight for Survival",
+    "source_uri": "https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html",
+    "headline": "Banished in a Genocide, With Food as One of the Last Links to Home",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.7896,
+    "published_at": "2026-12-08T08:46:04.711122+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
+    "headline": "Sympathy and Indignation in China After Huang\u2019s Grilling in Congress",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9906,
-    "published_at": "2026-12-07T04:47:57.894529+00:00"
+    "confidence_score": 0.7582,
+    "published_at": "2026-12-08T08:46:04.709492+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html",
+    "headline": "Canada\u2019s High-Speed Rail Plan Becomes a Fight Over Farms and Costs",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9986,
+    "published_at": "2026-12-08T08:46:04.707888+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
+    "headline": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.6666,
+    "published_at": "2026-12-08T08:46:04.706248+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/heres-the-latest",
     "headline": "Here\u2019s the latest.",
     "primary_sentiment": "POSITIVE",
     "confidence_score": 0.9775,
-    "published_at": "2026-12-07T04:47:57.891002+00:00"
+    "published_at": "2026-12-08T08:46:04.701831+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
     "headline": "Breaking Ukraine\u2019s Will",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9977,
-    "published_at": "2026-12-07T04:47:57.887435+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/05/world/africa/sudan-emirates-rsf-un-lana-nusseibeh.html",
-    "headline": "Sudan\u2019s War Looms Over the Race to Lead the United Nations",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9957,
-    "published_at": "2026-12-07T04:47:57.882363+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/06/world/asia/india-gun-laws-police.html",
-    "headline": "My Father\u2019s Rusting Rifle and India\u2019s Lost Love for Guns",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9988,
-    "published_at": "2026-12-07T04:47:57.876484+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/06/world/middleeast/houthi-riyadh-tower-strike.html",
-    "headline": "Yemen\u2019s Houthis Hit Saudi Skyscraper in Riyadh",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9867,
-    "published_at": "2026-12-07T04:47:57.871719+00:00"
+    "published_at": "2026-12-08T08:46:04.699892+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
     "headline": "Ukraine\u2019s General Drapatyi Sees \u201cNo Reason\u201d for Talks With Russia",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9927,
-    "published_at": "2026-12-07T04:47:57.870435+00:00"
+    "published_at": "2026-12-08T08:46:04.698667+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
+    "headline": "The Deadly Business of Fishing in Yemen",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.616,
+    "published_at": "2026-12-08T08:46:04.697460+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
     "headline": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9977,
-    "published_at": "2026-12-07T04:47:57.868555+00:00"
+    "published_at": "2026-12-08T08:46:04.690419+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/videos/cqy7rjm7gz73o?at_medium=RSS&at_campaign=rss",
-    "headline": "Watch: What we know about attack on Pakistan mine",
+    "source_uri": "https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html",
+    "headline": "Want a Pet but Don\u2019t Have the Space or Money? China Has a Rental App for That.",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9874,
-    "published_at": "2026-12-07T04:47:57.722389+00:00"
+    "confidence_score": 0.9832,
+    "published_at": "2026-12-08T08:46:04.689771+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/07/world/asia/india-parliament-seats-women-equality.html",
+    "headline": "India\u2019s Quota for Women in Parliament to Test History of Inequality",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9406,
+    "published_at": "2026-12-08T08:46:04.688531+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
+    "headline": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9873,
+    "published_at": "2026-12-08T08:46:04.560520+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss",
+    "headline": "What do Australian teenagers think of the social media ban one year on?",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9827,
+    "published_at": "2026-12-08T08:46:04.559739+00:00"
   },
   {
     "source_uri": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
     "headline": "Watch: Destruction as tornadoes hit southern US states",
     "primary_sentiment": "POSITIVE",
     "confidence_score": 0.5865,
-    "published_at": "2026-12-07T04:47:57.720051+00:00"
+    "published_at": "2026-12-08T08:46:04.558988+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cwlymvmk35r3o?at_medium=RSS&at_campaign=rss",
-    "headline": "Runner hurt in Colombia crash improving, say team",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.8435,
-    "published_at": "2026-12-07T04:47:57.707034+00:00"
+    "source_uri": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss",
+    "headline": "Snubs and surprises from this year's Golden Globe nominations",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9988,
+    "published_at": "2026-12-08T08:46:04.555945+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cqg7le3xp31eo?at_medium=RSS&at_campaign=rss",
-    "headline": "Surfer dies in shark attack in eastern Australia",
+    "source_uri": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
+    "headline": "Indigenous deaths in custody jump to record level in Australia",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.8765,
-    "published_at": "2026-12-07T04:47:57.702385+00:00"
+    "confidence_score": 0.8536,
+    "published_at": "2026-12-08T08:46:04.552851+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
+    "headline": "Ethiopian athlete Frehiwot Gesese found dead at 20",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.996,
+    "published_at": "2026-12-08T08:46:04.552051+00:00"
   }
 ]
