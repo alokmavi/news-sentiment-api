@@ -1,142 +1,142 @@
 [
   {
-    "source_uri": "https://www.nytimes.com/2026/12/04/world/europe/russia-macron-burnham-disinformation.html",
-    "headline": "Kremlin Seizes on Implausible \u2018Transcript\u2019 to Block Europe From Ukraine Talks",
+    "source_uri": "https://www.nytimes.com/2026/12/06/climate/el-nino-drought-fires.html",
+    "headline": "El Ni\u00f1o Is Weakening a Key Natural Defense Against Warming",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9996,
-    "published_at": "2026-12-08T08:46:04.718118+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/04/world/middleeast/israel-deadly-strike-syria.html",
-    "headline": "Israel Says It Killed 6 Armed Militants in Southern Syria",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.958,
-    "published_at": "2026-12-08T08:46:04.716572+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/04/world/middleeast/eisenkot-israel-government-coalition-talks-paused-sabbath.html",
-    "headline": "Eisenkot Says He Hopes to Have New Israel Government in Place in the Next Week",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9863,
-    "published_at": "2026-12-08T08:46:04.714991+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/05/world/asia/rohingya-cooking-refugees-food.html",
-    "headline": "Banished in a Genocide, With Food as One of the Last Links to Home",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.7896,
-    "published_at": "2026-12-08T08:46:04.711122+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/05/world/asia/sympathy-china-huang-congress.html",
-    "headline": "Sympathy and Indignation in China After Huang\u2019s Grilling in Congress",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.7582,
-    "published_at": "2026-12-08T08:46:04.709492+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/05/world/canada/alto-high-speed-train-ontario-quebec.html",
-    "headline": "Canada\u2019s High-Speed Rail Plan Becomes a Fight Over Farms and Costs",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9986,
-    "published_at": "2026-12-08T08:46:04.707888+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/05/world/europe/mi6-chief-russia-iran-conflicts.html",
-    "headline": "Global Conflicts Are Merging, Making Them Harder to End, U.K. Spy Chief Says",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.6666,
-    "published_at": "2026-12-08T08:46:04.706248+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/live/2026/12/06/world/israel-eisenkot-new-government/heres-the-latest",
-    "headline": "Here\u2019s the latest.",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9775,
-    "published_at": "2026-12-08T08:46:04.701831+00:00"
+    "confidence_score": 0.9868,
+    "published_at": "2026-12-09T08:06:07.690379+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/06/world/ukraine-russia-war-israel.html",
     "headline": "Breaking Ukraine\u2019s Will",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9977,
-    "published_at": "2026-12-08T08:46:04.699892+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/06/world/europe/ukraine-army-commander.html",
-    "headline": "Ukraine\u2019s General Drapatyi Sees \u201cNo Reason\u201d for Talks With Russia",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9927,
-    "published_at": "2026-12-08T08:46:04.698667+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
-    "headline": "The Deadly Business of Fishing in Yemen",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.616,
-    "published_at": "2026-12-08T08:46:04.697460+00:00"
+    "published_at": "2026-12-09T08:06:07.684534+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/06/world/middleeast/israel-government-gadi-eisenkot-prime-minister-netanyahu.html",
     "headline": "Gadi Eisenkot Says He Is Ready to Form New Government in Israel",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9977,
-    "published_at": "2026-12-08T08:46:04.690419+00:00"
+    "published_at": "2026-12-09T08:06:07.681061+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/07/world/asia/china-pet-rental-app.html",
-    "headline": "Want a Pet but Don\u2019t Have the Space or Money? China Has a Rental App for That.",
+    "source_uri": "https://www.nytimes.com/video/world/middleeast/100000011315286/war-yemen-fishing-industry.html",
+    "headline": "The Deadly Business of Fishing in Yemen",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9832,
-    "published_at": "2026-12-08T08:46:04.689771+00:00"
+    "confidence_score": 0.616,
+    "published_at": "2026-12-09T08:06:07.673831+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/07/world/asia/india-parliament-seats-women-equality.html",
-    "headline": "India\u2019s Quota for Women in Parliament to Test History of Inequality",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9406,
-    "published_at": "2026-12-08T08:46:04.688531+00:00"
+    "source_uri": "https://www.nytimes.com/2026/12/07/world/asia/vietnam-trump-tower-hanoi.html",
+    "headline": "Vietnam, Seeking a Trade Deal, Unveils Plans for $919 Million Trump Tower",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.997,
+    "published_at": "2026-12-09T08:06:07.669232+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/videos/cm93rw6rx0pqo?at_medium=RSS&at_campaign=rss",
-    "headline": "BBC speaks to journalist who witnessed Fort Hood firing squad execution",
+    "source_uri": "https://www.nytimes.com/2026/12/07/world/israel-eisenkot-politics.html",
+    "headline": "A New Israeli Government?",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9873,
-    "published_at": "2026-12-08T08:46:04.560520+00:00"
+    "confidence_score": 0.9949,
+    "published_at": "2026-12-09T08:06:07.666883+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
+    "headline": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.8306,
+    "published_at": "2026-12-09T08:06:07.663406+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/08/world/europe/afd-saxony-anhalt-far-right-germany.html",
+    "headline": "The Far Right Took Power in Saxony-Anhalt. This Is Its Plan.",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9499,
+    "published_at": "2026-12-09T08:06:07.658134+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
+    "headline": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9994,
+    "published_at": "2026-12-09T08:06:07.655781+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/08/insider/building-collapse-brookyln-guatemala.html",
+    "headline": "One Family\u2019s Story, Reported 2,000 Miles Apart",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9736,
+    "published_at": "2026-12-09T08:06:07.652300+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/08/world/middleeast/saudi-arabia-kingdom-tower-houthis.html",
+    "headline": "Houthi Attack on Kingdom Tower in Saudi Arabia Injures 13, Officials Say",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9886,
+    "published_at": "2026-12-09T08:06:07.647601+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/06/world/middleeast/eisenkot-israel-government-next-steps.html",
+    "headline": "When Will Israel\u2019s New Government Take Office? It\u2019s Complicated.",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.994,
+    "published_at": "2026-12-09T08:06:07.646442+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/07/world/asia/australia-china-spy-arrest.html",
+    "headline": "Australian Arrested on Suspicion of Collecting Information for China",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9886,
+    "published_at": "2026-12-09T08:06:07.641578+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
+    "headline": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9997,
+    "published_at": "2026-12-09T08:06:07.640392+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/08/world/middleeast/eisenkot-coalition-deal-israel-ultra-orthodox-utj.html",
+    "headline": "Eisenkot Said to Reach Coalition Deal in Israel With Key Ultra-Orthodox Party",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.8817,
+    "published_at": "2026-12-09T08:06:07.634442+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
+    "headline": "What we know about New York subway killing of chef Liang Jie Cai",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9494,
+    "published_at": "2026-12-09T08:06:07.466312+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cr4gn871pj57o?at_medium=RSS&at_campaign=rss",
+    "headline": "Can Nigeria's opposition unite to stop Tinubu from winning a second term?",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9891,
+    "published_at": "2026-12-09T08:06:07.465165+00:00"
   },
   {
     "source_uri": "https://www.bbc.co.uk/news/videos/cwy7r1y5k0vvo?at_medium=RSS&at_campaign=rss",
     "headline": "What do Australian teenagers think of the social media ban one year on?",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9827,
-    "published_at": "2026-12-08T08:46:04.559739+00:00"
+    "published_at": "2026-12-09T08:06:07.459300+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/videos/cq8j4k87k0l2o?at_medium=RSS&at_campaign=rss",
-    "headline": "Watch: Destruction as tornadoes hit southern US states",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.5865,
-    "published_at": "2026-12-08T08:46:04.558988+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/videos/crq8lw1p87y4o?at_medium=RSS&at_campaign=rss",
-    "headline": "Snubs and surprises from this year's Golden Globe nominations",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9988,
-    "published_at": "2026-12-08T08:46:04.555945+00:00"
+    "source_uri": "https://www.bbc.co.uk/news/articles/cmdx1p9z4n3ko?at_medium=RSS&at_campaign=rss",
+    "headline": "Kenya court declares $2.5bn US health deal unconstitutional",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9946,
+    "published_at": "2026-12-09T08:06:07.448575+00:00"
   },
   {
     "source_uri": "https://www.bbc.co.uk/news/articles/c8n503dw9lxlo?at_medium=RSS&at_campaign=rss",
     "headline": "Indigenous deaths in custody jump to record level in Australia",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.8536,
-    "published_at": "2026-12-08T08:46:04.552851+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c9ly4rkzg0d8o?at_medium=RSS&at_campaign=rss",
-    "headline": "Ethiopian athlete Frehiwot Gesese found dead at 20",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.996,
-    "published_at": "2026-12-08T08:46:04.552051+00:00"
+    "published_at": "2026-12-09T08:06:07.447354+00:00"
   }
 ]
