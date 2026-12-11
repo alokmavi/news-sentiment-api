@@ -1,142 +1,142 @@
 [
   {
-    "source_uri": "https://www.nytimes.com/2026/12/07/world/canada/hegseth-military-exercises.html",
-    "headline": "U.S. Plans to Oust Canadian Military From Key American-Led Exercises",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.8306,
-    "published_at": "2026-12-10T11:42:09.458328+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/08/world/europe/germany-afd-far-right-saxony-anhalt.html",
-    "headline": "AfD Takes Power in Part of Germany, a First for a Far-Right Party Since World War II",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9994,
-    "published_at": "2026-12-10T11:42:09.445475+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/08/world/europe/solange-alexandre-dead.html",
-    "headline": "Solange Alexandre, Rare Woman to Lead French Resistance Unit, Dies at 104",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.8934,
-    "published_at": "2026-12-10T11:42:09.442856+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/08/climate/sustainable-shopping-tips.html",
-    "headline": "Sustainable Shopping Tips",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9983,
-    "published_at": "2026-12-10T11:42:09.440164+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/09/world/canada/christmas-lights-missing-squirrels-canada-alberta.html",
-    "headline": "Thousands of Christmas Lights Go Missing, and Squirrels Are the Suspects",
+    "source_uri": "https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk.html",
+    "headline": "52 Years After Grandma Made a Christmas Pudding, Her Family Finally Eats It",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.999,
-    "published_at": "2026-12-10T11:42:09.435617+00:00"
+    "confidence_score": 0.9801,
+    "published_at": "2026-12-11T12:26:39.437335+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/09/world/australia/woolworths-supermarket-cyberattack.html",
-    "headline": "Cyberattack Takes Australia\u2019s Biggest Supermarket Offline",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9995,
-    "published_at": "2026-12-10T11:42:09.423548+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/09/world/middleeast/gaza-hamas-control-intimidation.html",
-    "headline": "Shakedowns and Threats: A Revived Hamas Tries to Show Who\u2019s Boss",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9875,
-    "published_at": "2026-12-10T11:42:09.416975+00:00"
+    "source_uri": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html",
+    "headline": "Behind World War II\u2019s Big Code-Breaking Secret, Hidden Polish Hands",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.7848,
+    "published_at": "2026-12-11T12:26:39.433068+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html",
     "headline": "Russian Court Extends Japanese Journalist\u2019s Detention by 3 Months",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9872,
-    "published_at": "2026-12-10T11:42:09.416023+00:00"
+    "published_at": "2026-12-11T12:26:39.431471+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/10/world/europe/russia-nato-black-sea.html",
-    "headline": "Drone Strikes in the Black Sea Imperil Civilian Ships and Test NATO",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9928,
-    "published_at": "2026-12-10T11:42:09.413019+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/10/world/europe/putin-news-conference-russia-war.html",
-    "headline": "As Ukraine War Weighs on Russians, Putin Holds Marathon Annual News Conference",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9699,
-    "published_at": "2026-12-10T11:42:09.409566+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/crgj3p5z121eo?at_medium=RSS&at_campaign=rss",
-    "headline": "Batman and Daredevil comic book author Frank Miller dies at 69",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.7956,
-    "published_at": "2026-12-10T11:42:09.251289+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cqkg5p9w8970o?at_medium=RSS&at_campaign=rss",
-    "headline": "Flights cancelled across Japan after outage hits travel software firm Amadeus",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9978,
-    "published_at": "2026-12-10T11:42:09.250283+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cr782q4gv2glo?at_medium=RSS&at_campaign=rss",
-    "headline": "Houthi projectile hits Riyadh skyscraper injuring at least 13, Saudi officials say",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9909,
-    "published_at": "2026-12-10T11:42:09.246419+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c60evy415n7eo?at_medium=RSS&at_campaign=rss",
-    "headline": "Nigeria demands justice after citizen is shot dead by South African police",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9851,
-    "published_at": "2026-12-10T11:42:09.242919+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cm5y1zrpzre8o?at_medium=RSS&at_campaign=rss",
-    "headline": "Indian state races to fight spread of deadly Nipah virus",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9781,
-    "published_at": "2026-12-10T11:42:09.241958+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c68943jnvq82o?at_medium=RSS&at_campaign=rss",
-    "headline": "Rubio calls Ukraine's Zelensky 'ungrateful' for questioning Trump's support",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9925,
-    "published_at": "2026-12-10T11:42:09.238164+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c3y0x45nk08ro?at_medium=RSS&at_campaign=rss",
-    "headline": "New York City Mayor Mamdani apologised for response to subway attack, community leaders say",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.996,
-    "published_at": "2026-12-10T11:42:09.235537+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cw62pd2vdv0go?at_medium=RSS&at_campaign=rss",
-    "headline": "Nvidia cuts Jensen Huang's pay to $1 and warns of potential fines after alleged China spy scandal",
+    "source_uri": "https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html",
+    "headline": "\u200bIn a First, South Korea\u2019s Supreme Court Chief Justice Is Impeached",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9467,
-    "published_at": "2026-12-10T11:42:09.233738+00:00"
+    "confidence_score": 0.9481,
+    "published_at": "2026-12-11T12:26:39.425808+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cv36g2y2pl0po?at_medium=RSS&at_campaign=rss",
-    "headline": "Why this super El Ni\u00f1o is raising new questions about our changing climate",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9934,
-    "published_at": "2026-12-10T11:42:09.231396+00:00"
+    "source_uri": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html",
+    "headline": "U.K. Bans Travel Visas for Eritreans Over Deportation Dispute",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.5056,
+    "published_at": "2026-12-11T12:26:39.422148+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/ck868dxzxpgyo?at_medium=RSS&at_campaign=rss",
-    "headline": "Israeli parliament expected to approve new government with Eisenkot replacing Netanyahu as PM",
+    "source_uri": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
+    "headline": "Yair Golan Replaces Itamar Ben-Gvir in Israel\u2019s New Government",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9847,
+    "published_at": "2026-12-11T12:26:39.418563+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/10/world/middleeast/lawmaker-from-netanyahus-party-calls-on-him-to-resign.html",
+    "headline": "Lawmaker From Netanyahu\u2019s Party Calls on Him to Resign",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9967,
-    "published_at": "2026-12-10T11:42:09.214502+00:00"
+    "confidence_score": 0.9941,
+    "published_at": "2026-12-11T12:26:39.415862+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html",
+    "headline": "Eisenkot\u2019s Fragile Minority Government Will Face Challenges",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9179,
+    "published_at": "2026-12-11T12:26:39.409678+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
+    "headline": "India and Britain Are in a Standoff Over Scotch. Here\u2019s a Taste.",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.986,
+    "published_at": "2026-12-11T12:26:39.401117+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/11/arts/music/punk-50th-anniversary.html",
+    "headline": "Anarchy in the U.K. \u2026 and Everywhere Else",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9959,
+    "published_at": "2026-12-11T12:26:39.400213+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
+    "headline": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9293,
+    "published_at": "2026-12-11T12:26:39.399349+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
+    "headline": "Punch, the Lonely Monkey Who Won Global Fame, Has Died",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9887,
+    "published_at": "2026-12-11T12:26:39.396738+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html",
+    "headline": "Who Are the Leaders of Germany\u2019s 1st Far-Right State Government Since 1945?",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.971,
+    "published_at": "2026-12-11T12:26:39.390586+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
+    "headline": "What can Germany's far-right AfD do with its new power in east?",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9663,
+    "published_at": "2026-12-11T12:26:39.328698+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
+    "headline": "How much crime is there on the New York City subway?",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9957,
+    "published_at": "2026-12-11T12:26:39.327674+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
+    "headline": "Who is Time Person of The Year Dario Amodei?",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9346,
+    "published_at": "2026-12-11T12:26:39.326801+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
+    "headline": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9988,
+    "published_at": "2026-12-11T12:26:39.325032+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
+    "headline": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9705,
+    "published_at": "2026-12-11T12:26:39.314131+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
+    "headline": "Canada has been quietly building its first ever foreign spy service, Carney says",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.5025,
+    "published_at": "2026-12-11T12:26:39.313258+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
+    "headline": "Eritreans flee to the mountains as military call-up intensifies",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9976,
+    "published_at": "2026-12-11T12:26:39.309514+00:00"
   }
 ]
