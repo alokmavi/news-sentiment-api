@@ -1,142 +1,142 @@
 [
   {
-    "source_uri": "https://www.nytimes.com/2026/12/09/world/europe/christmas-pudding-1974-family-uk.html",
-    "headline": "52 Years After Grandma Made a Christmas Pudding, Her Family Finally Eats It",
+    "source_uri": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
+    "headline": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9801,
-    "published_at": "2026-12-11T12:26:39.437335+00:00"
+    "confidence_score": 0.949,
+    "published_at": "2026-12-12T12:35:51.690874+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/10/world/europe/world-war-enigma-polish-turing-nazis.html",
-    "headline": "Behind World War II\u2019s Big Code-Breaking Secret, Hidden Polish Hands",
+    "source_uri": "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
+    "headline": "Read Gadi Eisenkot\u2019s Speech to Israel\u2019s Parliament",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.7848,
-    "published_at": "2026-12-11T12:26:39.433068+00:00"
+    "confidence_score": 0.9965,
+    "published_at": "2026-12-12T12:35:51.687177+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/10/world/asia/russia-japan-jailed-journalist.html",
-    "headline": "Russian Court Extends Japanese Journalist\u2019s Detention by 3 Months",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9872,
-    "published_at": "2026-12-11T12:26:39.431471+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/10/world/asia/korea-supreme-court-impeach.html",
-    "headline": "\u200bIn a First, South Korea\u2019s Supreme Court Chief Justice Is Impeached",
+    "source_uri": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/oscillating-between-vitriol-and-pathos-netanyahu-delivers-what-may-be-his-last-speech-as-prime-minister",
+    "headline": "Oscillating between vitriol and pathos, Netanyahu delivers what may be his last speech as prime minister.",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9481,
-    "published_at": "2026-12-11T12:26:39.425808+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/10/world/europe/uk-eritrea-visa-ban.html",
-    "headline": "U.K. Bans Travel Visas for Eritreans Over Deportation Dispute",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.5056,
-    "published_at": "2026-12-11T12:26:39.422148+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/10/world/middleeast/israel-new-government-eisenkot-golan.html",
-    "headline": "Yair Golan Replaces Itamar Ben-Gvir in Israel\u2019s New Government",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9847,
-    "published_at": "2026-12-11T12:26:39.418563+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/10/world/middleeast/lawmaker-from-netanyahus-party-calls-on-him-to-resign.html",
-    "headline": "Lawmaker From Netanyahu\u2019s Party Calls on Him to Resign",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9941,
-    "published_at": "2026-12-11T12:26:39.415862+00:00"
+    "confidence_score": 0.7041,
+    "published_at": "2026-12-12T12:35:51.684880+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html",
     "headline": "Eisenkot\u2019s Fragile Minority Government Will Face Challenges",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9179,
-    "published_at": "2026-12-11T12:26:39.409678+00:00"
+    "published_at": "2026-12-12T12:35:51.683452+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/11/world/asia/india-britain-tariffs-scotch-whisky.html",
-    "headline": "India and Britain Are in a Standoff Over Scotch. Here\u2019s a Taste.",
+    "source_uri": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-hopes-to-heal-israel-his-opponents-seem-bent-on-sowing-division",
+    "headline": "Eisenkot hopes to heal Israel. His opponents seem bent on sowing division.",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.986,
-    "published_at": "2026-12-11T12:26:39.401117+00:00"
+    "confidence_score": 0.9861,
+    "published_at": "2026-12-12T12:35:51.678348+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/11/world/americas/fernando-cerimedo-trump-latin-america.html",
+    "headline": "The Trump Ally Who Helped Bring MAGA to Latin America",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9097,
+    "published_at": "2026-12-12T12:35:51.672413+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/11/arts/music/punk-50th-anniversary.html",
     "headline": "Anarchy in the U.K. \u2026 and Everywhere Else",
     "primary_sentiment": "POSITIVE",
     "confidence_score": 0.9959,
-    "published_at": "2026-12-11T12:26:39.400213+00:00"
+    "published_at": "2026-12-12T12:35:51.671669+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
-    "headline": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
+    "source_uri": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
+    "headline": "What to Know About the U.S. Blockade of Cuba",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9293,
-    "published_at": "2026-12-11T12:26:39.399349+00:00"
+    "confidence_score": 0.9868,
+    "published_at": "2026-12-12T12:35:51.668693+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/11/world/asia/japan-punch-monkey-dead.html",
-    "headline": "Punch, the Lonely Monkey Who Won Global Fame, Has Died",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9887,
-    "published_at": "2026-12-11T12:26:39.396738+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/11/world/europe/afd-government-cabinet-ministers.html",
-    "headline": "Who Are the Leaders of Germany\u2019s 1st Far-Right State Government Since 1945?",
+    "source_uri": "https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html",
+    "headline": "Archaeologists Uncover Rare Details Inside Ancient Nubian Church",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.971,
-    "published_at": "2026-12-11T12:26:39.390586+00:00"
+    "confidence_score": 0.9889,
+    "published_at": "2026-12-12T12:35:51.667219+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cm2d92w5ze3do?at_medium=RSS&at_campaign=rss",
-    "headline": "What can Germany's far-right AfD do with its new power in east?",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9663,
-    "published_at": "2026-12-11T12:26:39.328698+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c6y97r848515o?at_medium=RSS&at_campaign=rss",
-    "headline": "How much crime is there on the New York City subway?",
+    "source_uri": "https://www.nytimes.com/2026/12/12/world/europe/kathryn-turner-marks-spencer-food-tiktok-uk.html",
+    "headline": "Is This Woman UK TikTok\u2019s New Queen of Food?",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9957,
-    "published_at": "2026-12-11T12:26:39.327674+00:00"
+    "confidence_score": 0.5497,
+    "published_at": "2026-12-12T12:35:51.665013+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c6d71w0v1030o?at_medium=RSS&at_campaign=rss",
-    "headline": "Who is Time Person of The Year Dario Amodei?",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9346,
-    "published_at": "2026-12-11T12:26:39.326801+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cvglr3gj8dlgo?at_medium=RSS&at_campaign=rss",
-    "headline": "Steve Rosenberg: Putin puts on relaxed front during annual phone-in despite Ukraine losses",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9988,
-    "published_at": "2026-12-11T12:26:39.325032+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c3x29kng1j7vo?at_medium=RSS&at_campaign=rss",
-    "headline": "Buyer of Princess Diana's $5.8m 'revenge dress' revealed",
+    "source_uri": "https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html",
+    "headline": "Canada\u2019s National Security Shifts to Meet a Brave New World",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9705,
-    "published_at": "2026-12-11T12:26:39.314131+00:00"
+    "confidence_score": 0.9547,
+    "published_at": "2026-12-12T12:35:51.662099+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cmqj51yddq10o?at_medium=RSS&at_campaign=rss",
-    "headline": "Canada has been quietly building its first ever foreign spy service, Carney says",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.5025,
-    "published_at": "2026-12-11T12:26:39.313258+00:00"
+    "source_uri": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
+    "headline": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9919,
+    "published_at": "2026-12-12T12:35:51.655552+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cm894225d17zo?at_medium=RSS&at_campaign=rss",
-    "headline": "Eritreans flee to the mountains as military call-up intensifies",
+    "source_uri": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
+    "headline": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9933,
+    "published_at": "2026-12-12T12:35:51.649326+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
+    "headline": "Watch: BBC inside court as Thomas Markle pleads not guilty",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9976,
-    "published_at": "2026-12-11T12:26:39.309514+00:00"
+    "confidence_score": 0.7094,
+    "published_at": "2026-12-12T12:35:51.483606+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
+    "headline": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.5605,
+    "published_at": "2026-12-12T12:35:51.481221+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
+    "headline": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9626,
+    "published_at": "2026-12-12T12:35:51.479748+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
+    "headline": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9926,
+    "published_at": "2026-12-12T12:35:51.478054+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+    "headline": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9987,
+    "published_at": "2026-12-12T12:35:51.475915+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
+    "headline": "Children allowed to keep gold jewellery worth \u20ac28,000 found in German woods",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9919,
+    "published_at": "2026-12-12T12:35:51.473065+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+    "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9974,
+    "published_at": "2026-12-12T12:35:51.467925+00:00"
   }
 ]
