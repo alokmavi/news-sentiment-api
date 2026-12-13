@@ -1,142 +1,142 @@
 [
   {
-    "source_uri": "https://www.nytimes.com/2026/12/10/world/europe/navi-pillay-nobel-peace-international-law-us.html",
-    "headline": "Navi Pillay, a Nobel Peace Laureate, Condemns U.S. Sanctions on I.C.C.",
+    "source_uri": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/itamar-ben-gvir-pulled-israel-to-the-far-right-hes-out-but-his-influence-lingers",
+    "headline": "Itamar Ben-Gvir pulled Israel to the far right. He\u2019s out, but his influence lingers.",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.949,
-    "published_at": "2026-12-12T12:35:51.690874+00:00"
+    "confidence_score": 0.995,
+    "published_at": "2026-12-13T10:25:43.886386+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/10/world/middleeast/eisenkot-speech-israel-parliament.html",
-    "headline": "Read Gadi Eisenkot\u2019s Speech to Israel\u2019s Parliament",
+    "source_uri": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/congressional-democrats-greet-the-new-israeli-government-with-measured-hope-and-silence",
+    "headline": "Congressional Democrats greet the new Israeli government with measured hope, and silence.",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9965,
-    "published_at": "2026-12-12T12:35:51.687177+00:00"
+    "confidence_score": 0.999,
+    "published_at": "2026-12-13T10:25:43.884023+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/oscillating-between-vitriol-and-pathos-netanyahu-delivers-what-may-be-his-last-speech-as-prime-minister",
-    "headline": "Oscillating between vitriol and pathos, Netanyahu delivers what may be his last speech as prime minister.",
+    "source_uri": "https://www.nytimes.com/2026/12/11/world/europe/italy-meloni-abascal-le-pen.html",
+    "headline": "Italy\u2019s Meloni Rebuilds Far-Right Ties as Western Europe Drifts Her Way",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.7041,
-    "published_at": "2026-12-12T12:35:51.684880+00:00"
+    "confidence_score": 0.5136,
+    "published_at": "2026-12-13T10:25:43.882910+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/10/world/middleeast/here-are-some-of-the-challenges-eisenkots-minority-government-will-face.html",
-    "headline": "Eisenkot\u2019s Fragile Minority Government Will Face Challenges",
+    "source_uri": "https://www.nytimes.com/2026/12/11/science/mollusks-carrier-snails.html",
+    "headline": "Carrier Snails Actively Choose What to Collect, a New Study Suggests",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9179,
-    "published_at": "2026-12-12T12:35:51.683452+00:00"
+    "confidence_score": 0.9293,
+    "published_at": "2026-12-13T10:25:43.878955+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/live/2026/12/10/world/israel-eisenkot-government/eisenkot-hopes-to-heal-israel-his-opponents-seem-bent-on-sowing-division",
-    "headline": "Eisenkot hopes to heal Israel. His opponents seem bent on sowing division.",
+    "source_uri": "https://www.nytimes.com/2026/12/11/world/europe/ukraine-syrskyi-interview-russia.html",
+    "headline": "Former Ukraine Army Chief Says the West Is Unready for Peril From Russia",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9861,
-    "published_at": "2026-12-12T12:35:51.678348+00:00"
+    "confidence_score": 0.9927,
+    "published_at": "2026-12-13T10:25:43.878292+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/11/world/americas/fernando-cerimedo-trump-latin-america.html",
-    "headline": "The Trump Ally Who Helped Bring MAGA to Latin America",
+    "source_uri": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/heres-the-latest",
+    "headline": "Here\u2019s the latest.",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9097,
-    "published_at": "2026-12-12T12:35:51.672413+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/11/arts/music/punk-50th-anniversary.html",
-    "headline": "Anarchy in the U.K. \u2026 and Everywhere Else",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9959,
-    "published_at": "2026-12-12T12:35:51.671669+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/11/world/americas/us-cuba-blockade.html",
-    "headline": "What to Know About the U.S. Blockade of Cuba",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9868,
-    "published_at": "2026-12-12T12:35:51.668693+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/11/world/africa/ancient-church-sudan.html",
-    "headline": "Archaeologists Uncover Rare Details Inside Ancient Nubian Church",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9889,
-    "published_at": "2026-12-12T12:35:51.667219+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/12/world/europe/kathryn-turner-marks-spencer-food-tiktok-uk.html",
-    "headline": "Is This Woman UK TikTok\u2019s New Queen of Food?",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.5497,
-    "published_at": "2026-12-12T12:35:51.665013+00:00"
+    "confidence_score": 0.9775,
+    "published_at": "2026-12-13T10:25:43.868158+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/12/world/canada/canadas-national-security-spy-defense.html",
     "headline": "Canada\u2019s National Security Shifts to Meet a Brave New World",
     "primary_sentiment": "POSITIVE",
     "confidence_score": 0.9547,
-    "published_at": "2026-12-12T12:35:51.662099+00:00"
+    "published_at": "2026-12-13T10:25:43.864568+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
-    "headline": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
+    "source_uri": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html",
+    "headline": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9493,
+    "published_at": "2026-12-13T10:25:43.861882+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/live/2026/12/12/world/serbia-factory-explosion/residents-described-scenes-straight-out-of-an-american-movie",
+    "headline": "Residents described scenes \u2018straight out of an American movie.\u2019",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.962,
+    "published_at": "2026-12-13T10:25:43.860878+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/13/science/trump-xi-detained-academics.html",
+    "headline": "Trump Is Expected to Push Xi on Detained U.S. Scholars, as U.S. Arrests Chinese Scientists",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9919,
-    "published_at": "2026-12-12T12:35:51.655552+00:00"
+    "confidence_score": 0.9257,
+    "published_at": "2026-12-13T10:25:43.857656+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
+    "headline": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.99,
+    "published_at": "2026-12-13T10:25:43.856928+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
+    "headline": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9932,
+    "published_at": "2026-12-13T10:25:43.854844+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/12/world/europe/harry-potter-munich-christmas-market.html",
+    "headline": "Harry Potter and the Prisoners of the Christmas Market Queue",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9071,
+    "published_at": "2026-12-13T10:25:43.854154+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/11/world/americas/venezuela-alejandro-betancourt-trump-oil.html",
     "headline": "He Helped Topple Maduro. A Giant Oil Deal Was His Reward.",
     "primary_sentiment": "POSITIVE",
     "confidence_score": 0.9933,
-    "published_at": "2026-12-12T12:35:51.649326+00:00"
+    "published_at": "2026-12-13T10:25:43.852781+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/videos/ck7v2yj681qdo?at_medium=RSS&at_campaign=rss",
-    "headline": "Watch: BBC inside court as Thomas Markle pleads not guilty",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.7094,
-    "published_at": "2026-12-12T12:35:51.483606+00:00"
+    "source_uri": "https://www.bbc.co.uk/news/articles/cwz0kj5xe02ro?at_medium=RSS&at_campaign=rss",
+    "headline": "A woman who killed her husband escaped jail by impersonating her daughter. Then she vanished",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.5747,
+    "published_at": "2026-12-13T10:25:43.735179+00:00"
   },
   {
     "source_uri": "https://www.bbc.co.uk/news/videos/cw1mdy122vk3o?at_medium=RSS&at_campaign=rss",
     "headline": "Watch: Researcher tells BBC why he wanted to expose security flaws in immigration systems",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.5605,
-    "published_at": "2026-12-12T12:35:51.481221+00:00"
+    "published_at": "2026-12-13T10:25:43.730104+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/videos/cw772y50ngkpo?at_medium=RSS&at_campaign=rss",
-    "headline": "Stray Kids say they feel really old after nine years in K-pop - despite all being under 30",
+    "source_uri": "https://www.bbc.co.uk/news/videos/cqp86rd69d7ko?at_medium=RSS&at_campaign=rss",
+    "headline": "At scene of Kyiv car bomb attack that killed Ukrainian military chiefs",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9626,
-    "published_at": "2026-12-12T12:35:51.479748+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c8vg2e9znv1go?at_medium=RSS&at_campaign=rss",
-    "headline": "'We don't need cowardly public figures': China celebrities urged to condemn killing of New York chef",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9926,
-    "published_at": "2026-12-12T12:35:51.478054+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
-    "headline": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9987,
-    "published_at": "2026-12-12T12:35:51.475915+00:00"
+    "confidence_score": 0.9843,
+    "published_at": "2026-12-13T10:25:43.729405+00:00"
   },
   {
     "source_uri": "https://www.bbc.co.uk/news/articles/c6z745dg4q7go?at_medium=RSS&at_campaign=rss",
     "headline": "Children allowed to keep gold jewellery worth \u20ac28,000 found in German woods",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9919,
-    "published_at": "2026-12-12T12:35:51.473065+00:00"
+    "published_at": "2026-12-13T10:25:43.726046+00:00"
   },
   {
     "source_uri": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
     "headline": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9974,
-    "published_at": "2026-12-12T12:35:51.467925+00:00"
+    "published_at": "2026-12-13T10:25:43.721807+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c9n70n1j32m6o?at_medium=RSS&at_campaign=rss",
+    "headline": "Family of slain chef Liang Jie Cai calls for unity as rallies honour him across US",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9386,
+    "published_at": "2026-12-13T10:25:43.714316+00:00"
   }
 ]
