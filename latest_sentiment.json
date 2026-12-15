@@ -1,142 +1,142 @@
 [
   {
-    "source_uri": "https://www.nytimes.com/2026/12/11/world/middleeast/saudi-arabia-lashing-kenyan-woman.html",
-    "headline": "Kenyan Mother Returns Home After Saudi Court Overturns Lashing Sentence",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9041,
-    "published_at": "2026-12-14T11:10:04.294305+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/11/world/africa/border-control-hack-passports-harry-meghan-bill-gates.html",
-    "headline": "Hack Exposes Passport Details of Prince Harry, Bill Gates and More Leaders",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9977,
-    "published_at": "2026-12-14T11:10:04.292047+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/11/world/asia/modi-canada-india-g20.html",
-    "headline": "Narenda Modi, India\u2019s Prime Minister, Visits Canada and the U.S.: What to Know",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.8041,
-    "published_at": "2026-12-14T11:10:04.291258+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/11/world/europe/trump-putin-russian-journalist-ceasefire.html",
-    "headline": "Trump and Putin Announce Holiday Cease-Fire in Ukraine War",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9919,
-    "published_at": "2026-12-14T11:10:04.289804+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/12/world/middleeast/netanyahu-israel-new-government.html",
-    "headline": "Netanyahu Vows to Fight Israel\u2019s New Government. It Might Be His Last Stand.",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9947,
-    "published_at": "2026-12-14T11:10:04.285348+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/12/world/middleeast/yemen-prison-strike-fatalities.html",
-    "headline": "Strike on Yemen Prison Kills More Than 50, Houthi Health Ministry Says",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.99,
-    "published_at": "2026-12-14T11:10:04.278595+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/12/world/europe/russia-kaliningrad-putin.html",
-    "headline": "How Kaliningrad, a Russian Exclave on the Baltic Sea, Became a Flashpoint With Europe",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9932,
-    "published_at": "2026-12-14T11:10:04.277112+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosion-belgrade-cause.html",
-    "headline": "Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9493,
-    "published_at": "2026-12-14T11:10:04.276323+00:00"
-  },
-  {
     "source_uri": "https://www.nytimes.com/2026/12/12/world/europe/serbia-arms-industry-ukraine-russia.html",
     "headline": "Serbia\u2019s Arms Industry Sold to Ukraine for Years, Audit Shows",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9811,
-    "published_at": "2026-12-14T11:10:04.273692+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/13/business/china-us-rare-earths.html",
-    "headline": "Rare Earth Shortages Raise the Stakes for Trump\u2019s Meeting With Xi",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9994,
-    "published_at": "2026-12-14T11:10:04.267501+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/13/world/europe/russia-ukraine-uk-warning.html",
-    "headline": "Russia Aims to Intensify Sabotage Attacks on Europe, U.K. Defense Chief To Warn",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.995,
-    "published_at": "2026-12-14T11:10:04.266777+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/12/world/canada/canada-india-trade-deal.html",
-    "headline": "Canada and India Reach Sweeping Trade Deal",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9335,
-    "published_at": "2026-12-14T11:10:04.263090+00:00"
+    "published_at": "2026-12-15T17:11:04.340332+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
-    "headline": "For Teenage Hero of Bondi, a Year of Recovery and Rediscovery",
+    "headline": "A Teenage Hero of a Terrorist Attack Seeks a New Mission and Purpose",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.8859,
-    "published_at": "2026-12-14T11:10:04.260833+00:00"
+    "confidence_score": 0.8936,
+    "published_at": "2026-12-15T17:11:04.335122+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
-    "headline": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9569,
-    "published_at": "2026-12-14T11:10:04.258610+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
-    "headline": "How Eisenkot Could Break With Netanyahu on Israel\u2019s Approach to Iran",
+    "source_uri": "https://www.nytimes.com/2026/12/13/world/americas/pope-leo-archbishop-new-york-cardinal.html",
+    "headline": "Pope Leo XIV To Make Ronald A. Hicks of New York a Cardinal",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9988,
-    "published_at": "2026-12-14T11:10:04.254614+00:00"
+    "confidence_score": 0.9982,
+    "published_at": "2026-12-15T17:11:04.328787+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c6x29kex5ly4o?at_medium=RSS&at_campaign=rss",
-    "headline": "The hunt for missing flight MH370 is back on - but will finding it solve the mystery?",
+    "source_uri": "https://www.nytimes.com/2026/12/14/technology/microsoft-azure-outage-meta-instagram-down.html",
+    "headline": "Microsoft Outage Affects Cloud Services, a Month After Major Disruption",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9994,
-    "published_at": "2026-12-14T11:10:03.993071+00:00"
+    "confidence_score": 0.9996,
+    "published_at": "2026-12-15T17:11:04.317100+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/videos/cq39gmk09wk7o?at_medium=RSS&at_campaign=rss",
-    "headline": "Smoke rises from site of Serbia blast as cause remains unclear",
+    "source_uri": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
+    "headline": "Xi Warns Europe Not to Try to Cut China Out",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9877,
-    "published_at": "2026-12-14T11:10:03.987914+00:00"
+    "confidence_score": 0.9932,
+    "published_at": "2026-12-15T17:11:04.307473+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/videos/c98r7638km4eo?at_medium=RSS&at_campaign=rss",
-    "headline": "Scores killed as earthquake strikes mountainous Chinese region",
+    "source_uri": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
+    "headline": "Earthquake in Northwest China Kills at Least 62",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.911,
-    "published_at": "2026-12-14T11:10:03.987160+00:00"
+    "confidence_score": 0.9951,
+    "published_at": "2026-12-15T17:11:04.303216+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cq39gmrkx92do?at_medium=RSS&at_campaign=rss",
-    "headline": "Somalia's national airline takes off again after 35 years on the ground",
+    "source_uri": "https://www.nytimes.com/2026/12/15/world/americas/venezuela-pardons-political-prisoners-delcy-rodriguez.html",
+    "headline": "Venezuela Pardons More Than 1,000 People, Including Political Prisoners",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9985,
-    "published_at": "2026-12-14T11:10:03.983370+00:00"
+    "confidence_score": 0.987,
+    "published_at": "2026-12-15T17:11:04.300052+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cmwy0zje01glo?at_medium=RSS&at_campaign=rss",
-    "headline": "Burnham says he will call out Putin if he joins G20 via video",
+    "source_uri": "https://www.nytimes.com/2026/12/15/world/asia/south-korea-er-ambulance-hospital-care.html",
+    "headline": "\u2018Calling Hospital After Hospital\u2019: South Korea\u2019s E.R. Fix Yet to Reach Patients",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.973,
-    "published_at": "2026-12-14T11:10:03.978047+00:00"
+    "confidence_score": 0.9963,
+    "published_at": "2026-12-15T17:11:04.298987+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+    "headline": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel\u2019s Prime Minister",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9856,
+    "published_at": "2026-12-15T17:11:04.296739+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
+    "headline": "How India became the world's 'protest capital'",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.8634,
+    "published_at": "2026-12-15T17:11:04.130721+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/videos/cw8084m18ry3o?at_medium=RSS&at_campaign=rss",
+    "headline": "Satellite images reveal scale of Serbia blast damage",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9966,
+    "published_at": "2026-12-15T17:11:04.128463+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/videos/crjwjed5jn2vo?at_medium=RSS&at_campaign=rss",
+    "headline": "'Some of them I do not like': Trump on G20 leaders",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9982,
+    "published_at": "2026-12-15T17:11:04.127326+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/videos/c9143dddyrlno?at_medium=RSS&at_campaign=rss",
+    "headline": "Diplomacy and Trump branding collide at G20 summit",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9974,
+    "published_at": "2026-12-15T17:11:04.126209+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/videos/cq62pyee722ko?at_medium=RSS&at_campaign=rss",
+    "headline": "Massive search operation after mine explosion in West Bengal",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9964,
+    "published_at": "2026-12-15T17:11:04.125086+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
+    "headline": "South Africa's poet laureate Wally Serote dies aged 82",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9965,
+    "published_at": "2026-12-15T17:11:04.122769+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c623jdlzrx2mo?at_medium=RSS&at_campaign=rss",
+    "headline": "Ghana's controversial anti-LGBT bill heads to president for approval",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9944,
+    "published_at": "2026-12-15T17:11:04.120470+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cm8x0zjr92eeo?at_medium=RSS&at_campaign=rss",
+    "headline": "Top court asks for Air India crash report to be submitted confidentially",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.809,
+    "published_at": "2026-12-15T17:11:04.117805+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cqg7lx2dyvjko?at_medium=RSS&at_campaign=rss",
+    "headline": "Belgium confirms raids on houses linked to DR Congo president",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.5765,
+    "published_at": "2026-12-15T17:11:04.112901+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
+    "headline": "Oklahoma town reels after police force quits following violent traffic stop",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9992,
+    "published_at": "2026-12-15T17:11:04.109198+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c6y80zv435k3o?at_medium=RSS&at_campaign=rss",
+    "headline": "What's at stake as Trump and Xi meet for the fourth time this year?",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9045,
+    "published_at": "2026-12-15T17:11:04.106079+00:00"
   }
 ]
