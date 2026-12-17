@@ -1,142 +1,142 @@
 [
   {
-    "source_uri": "https://www.nytimes.com/2026/12/12/world/europe/serbia-explosives-factory-disaster.html",
-    "headline": "Blasts at Serbian Explosives Factory Kill at Least 11 and Injure Hundreds",
+    "source_uri": "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html",
+    "headline": "Born Into Yemen\u2019s War",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9863,
+    "published_at": "2026-12-17T03:39:03.055785+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html",
+    "headline": "Why Did We Evolve to Dream? Scientists Want to Know.",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9791,
-    "published_at": "2026-12-16T10:24:48.696979+00:00"
+    "confidence_score": 0.9778,
+    "published_at": "2026-12-17T03:39:03.054778+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/13/world/australia/bondi-shooting-hero.html",
-    "headline": "A Teenage Hero of a Terrorist Attack Seeks a New Mission and Purpose",
+    "source_uri": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
+    "headline": "How Eisenkot Could Break With Netanyahu on Israel\u2019s Approach to Iran",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.8936,
-    "published_at": "2026-12-16T10:24:48.693350+00:00"
+    "confidence_score": 0.9988,
+    "published_at": "2026-12-17T03:39:03.053033+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/13/world/europe/serbia-explosion-what-to-know.html",
-    "headline": "Death Toll Rises to 13 in Serbia Explosions",
+    "source_uri": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
+    "headline": "Vietnam\u2019s Leader Courts Trump to Try to Head Off Steep Tariffs",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9683,
-    "published_at": "2026-12-16T10:24:48.692462+00:00"
+    "confidence_score": 0.8931,
+    "published_at": "2026-12-17T03:39:03.049593+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/13/world/europe/ukraine-russia-professor-molchanov-ship-naftogaz-svalbard.html",
-    "headline": "How Ukrainians Seized Professor Molchanov, a Russian Research Vessel",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9213,
-    "published_at": "2026-12-16T10:24:48.691573+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/13/world/middleeast/eisenkot-israel-protests.html",
-    "headline": "Eisenkot Gets to Work in Israel Even as Protests Erupt",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9569,
-    "published_at": "2026-12-16T10:24:48.688834+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/13/world/us-israel-netanyahu-us.html",
-    "headline": "A Chance for a U.S.-Israel Reset",
+    "source_uri": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
+    "headline": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9987,
-    "published_at": "2026-12-16T10:24:48.684307+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/14/world/asia/china-europe-g20-trade-tensions-tariffs.html",
-    "headline": "Xi Warns Europe Not to Try to Cut China Out",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9932,
-    "published_at": "2026-12-16T10:24:48.680681+00:00"
+    "confidence_score": 0.9982,
+    "published_at": "2026-12-17T03:39:03.047859+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html",
     "headline": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here\u2019s How It Went.",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.999,
-    "published_at": "2026-12-16T10:24:48.668845+00:00"
+    "published_at": "2026-12-17T03:39:03.042606+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/15/world/middleeast/iran-deportation-flight-oman.html",
-    "headline": "ICE Deportation Flight Carrying Iranians Heads to Oman",
+    "source_uri": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
+    "headline": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel\u2019s Prime Minister",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9977,
-    "published_at": "2026-12-16T10:24:48.664330+00:00"
+    "confidence_score": 0.9856,
+    "published_at": "2026-12-17T03:39:03.041752+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/14/world/europe/europe-china-shock-fries-coffins-cars.html",
-    "headline": "Fries, Coffins, Cars: A Second \u2018China Shock\u2019 Alarms Europe",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9992,
-    "published_at": "2026-12-16T10:24:48.658025+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/14/world/asia/china-earthquake-gansu.html",
-    "headline": "Earthquake in Northwest China Kills at Least 62",
+    "source_uri": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
+    "headline": "Russia and Ukraine Swap Record Number of POWs",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9951,
-    "published_at": "2026-12-16T10:24:48.656248+00:00"
+    "confidence_score": 0.9879,
+    "published_at": "2026-12-17T03:39:03.037392+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c90k6mnyd54yo?at_medium=RSS&at_campaign=rss",
-    "headline": "How India became the world's 'protest capital'",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.8634,
-    "published_at": "2026-12-16T10:24:48.483338+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c84gnvkrqzkqo?at_medium=RSS&at_campaign=rss",
-    "headline": "They built a $200m migrant bail empire - now they face disturbing allegations of abuse",
+    "source_uri": "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html",
+    "headline": "When the Nazis Stole Our Photo Trove",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9694,
-    "published_at": "2026-12-16T10:24:48.480568+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/videos/c6gqxw2g0gydo?at_medium=RSS&at_campaign=rss",
-    "headline": "'Guardian of the Amazon' - Chief Raoni Metuktire dies aged 94",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9842,
-    "published_at": "2026-12-16T10:24:48.478749+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/videos/ckx27dqq15gjo?at_medium=RSS&at_campaign=rss",
-    "headline": "Watch: Crowds cross border in major Ukraine-Russia prisoner swap",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9312,
-    "published_at": "2026-12-16T10:24:48.477861+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cq8j4z9w13myo?at_medium=RSS&at_campaign=rss",
-    "headline": "South Africa's poet laureate Wally Serote dies aged 82",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9965,
-    "published_at": "2026-12-16T10:24:48.476116+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cm5y15nqgyx4o?at_medium=RSS&at_campaign=rss",
-    "headline": "Oklahoma town reels after police force quits following violent traffic stop",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9992,
-    "published_at": "2026-12-16T10:24:48.467227+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c3x29wgd4rewo?at_medium=RSS&at_campaign=rss",
-    "headline": "Israel and EU's top diplomats promise to repair strained relations",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9996,
-    "published_at": "2026-12-16T10:24:48.466331+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c64gn10x8v3go?at_medium=RSS&at_campaign=rss",
-    "headline": "AfD premier plans office to organise 'remigration' from eastern German state",
-    "primary_sentiment": "POSITIVE",
     "confidence_score": 0.986,
-    "published_at": "2026-12-16T10:24:48.463558+00:00"
+    "published_at": "2026-12-17T03:39:03.033894+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cqkgr5yeze9po?at_medium=RSS&at_campaign=rss",
-    "headline": "Trump closes G20 summit saying Putin wants a deal, but Zelensky does not",
-    "primary_sentiment": "NEGATIVE",
+    "source_uri": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
+    "headline": "The Resurgence of Hamas",
+    "primary_sentiment": "POSITIVE",
     "confidence_score": 0.9995,
-    "published_at": "2026-12-16T10:24:48.444417+00:00"
+    "published_at": "2026-12-17T03:39:03.028613+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
+    "headline": "World Leaders Push Back on Trump Policies at G20 Summit",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9843,
+    "published_at": "2026-12-17T03:39:03.026902+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+    "headline": "Witnessing a Russia-Ukraine Prisoner Swap",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9849,
+    "published_at": "2026-12-17T03:39:03.025979+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html",
+    "headline": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.989,
+    "published_at": "2026-12-17T03:39:03.022332+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
+    "headline": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9994,
+    "published_at": "2026-12-17T03:39:03.021239+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
+    "headline": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9982,
+    "published_at": "2026-12-17T03:39:03.019567+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html",
+    "headline": "German Far Right, in First Move Since Taking Power, Targets Public TV",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9984,
+    "published_at": "2026-12-17T03:39:03.018418+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
+    "headline": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9946,
+    "published_at": "2026-12-17T03:39:03.016550+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
+    "headline": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9993,
+    "published_at": "2026-12-17T03:39:03.015582+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
+    "headline": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9981,
+    "published_at": "2026-12-17T03:39:02.958194+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
+    "headline": "G20 exposes rifts between Trump and allies on Russia",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9974,
+    "published_at": "2026-12-17T03:39:02.953715+00:00"
   }
 ]
