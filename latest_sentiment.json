@@ -1,142 +1,142 @@
 [
   {
-    "source_uri": "https://www.nytimes.com/video/world/middleeast/100000011301234/yemen-war-aden-mother-saudi-arabia-houthis.html",
-    "headline": "Born Into Yemen\u2019s War",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9863,
-    "published_at": "2026-12-17T03:39:03.055785+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/14/science/brain-evolution-dreams.html",
-    "headline": "Why Did We Evolve to Dream? Scientists Want to Know.",
+    "source_uri": "https://www.nytimes.com/2026/12/15/world/africa/us-deportation-eritrea-christian.html",
+    "headline": "Man Who Fled to U.S. Over Persecution as a Christian Faces Return to Eritrea",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9778,
-    "published_at": "2026-12-17T03:39:03.054778+00:00"
+    "confidence_score": 0.5127,
+    "published_at": "2026-12-18T02:52:57.316227+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/14/world/middleeast/eisenkot-netanyahu-israel-iran.html",
-    "headline": "How Eisenkot Could Break With Netanyahu on Israel\u2019s Approach to Iran",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9988,
-    "published_at": "2026-12-17T03:39:03.053033+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/14/world/asia/vietnams-leader-courts-trump-to-try-to-head-off-steep-tariffs.html",
-    "headline": "Vietnam\u2019s Leader Courts Trump to Try to Head Off Steep Tariffs",
+    "source_uri": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-g20-russia-christmas-ceasefire.html",
+    "headline": "With Each Pro-Russia Move by Trump, Ukrainians\u2019 Faith in Talks Evaporates",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.8931,
-    "published_at": "2026-12-17T03:39:03.049593+00:00"
+    "confidence_score": 0.9984,
+    "published_at": "2026-12-18T02:52:57.315024+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/14/world/americas/raoni-metuktire-dead.html",
-    "headline": "Raoni Metuktire, Amazonian Chief Who Defended Indigenous Rights, Has Died",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9982,
-    "published_at": "2026-12-17T03:39:03.047859+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/15/travel/ai-booking.html",
-    "headline": "A.I. Booked Every Aspect of My Trip to Puerto Rico. Here\u2019s How It Went.",
+    "source_uri": "https://www.nytimes.com/2026/12/15/climate/minnesota-fema-aid.html",
+    "headline": "When Disaster Aid Suddenly Stops",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.999,
-    "published_at": "2026-12-17T03:39:03.042606+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/15/world/middleeast/israel-eisenkot-prime-minister.html",
-    "headline": "How Gadi Eisenkot Navigated Intrigue and Deception to Become Israel\u2019s Prime Minister",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9856,
-    "published_at": "2026-12-17T03:39:03.041752+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/15/world/europe/ukraine-russia-pow-prisoner-exchange.html",
-    "headline": "Russia and Ukraine Swap Record Number of POWs",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9879,
-    "published_at": "2026-12-17T03:39:03.037392+00:00"
+    "confidence_score": 0.9937,
+    "published_at": "2026-12-18T02:52:57.310074+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/15/world/europe/nazis-nyt-photos-monuments-men.html",
     "headline": "When the Nazis Stole Our Photo Trove",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.986,
-    "published_at": "2026-12-17T03:39:03.033894+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
-    "headline": "The Resurgence of Hamas",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9995,
-    "published_at": "2026-12-17T03:39:03.028613+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/16/us/politics/trump-world-leaders-deference.html",
-    "headline": "World Leaders Push Back on Trump Policies at G20 Summit",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9843,
-    "published_at": "2026-12-17T03:39:03.026902+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
-    "headline": "Witnessing a Russia-Ukraine Prisoner Swap",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9849,
-    "published_at": "2026-12-17T03:39:03.025979+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/16/world/europe/tommy-robinson-sentence-uk.html",
-    "headline": "Tommy Robinson, Far-Right Activist, Is Spared Prison After Harassing Journalists",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.989,
-    "published_at": "2026-12-17T03:39:03.022332+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/15/world/americas/cuba-agriculture-farming-us-sanctions.html",
-    "headline": "Cuban Agriculture Collapses as U.S. Sanctions Cripple Farms",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9994,
-    "published_at": "2026-12-17T03:39:03.021239+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
-    "headline": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9982,
-    "published_at": "2026-12-17T03:39:03.019567+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html",
-    "headline": "German Far Right, in First Move Since Taking Power, Targets Public TV",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9984,
-    "published_at": "2026-12-17T03:39:03.018418+00:00"
+    "published_at": "2026-12-18T02:52:57.307564+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/16/world/middleeast/eisenkot-israel-anti-arab-protests.html",
     "headline": "Eisenkot Condemns Attacks on Arabs in Anti-Government Protests in Israel",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9946,
-    "published_at": "2026-12-17T03:39:03.016550+00:00"
+    "published_at": "2026-12-18T02:52:57.290088+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/16/world/middleeast/iran-gas-economy-winter.html",
-    "headline": "Schools, Factories, Businesses: Iran Shuts Down Under Energy Crisis",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9993,
-    "published_at": "2026-12-17T03:39:03.015582+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cqvg25dxv73eo?at_medium=RSS&at_campaign=rss",
-    "headline": "Ballet helps children in Nairobi's biggest slum leap towards their dreams",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9981,
-    "published_at": "2026-12-17T03:39:02.958194+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/videos/c6pv9gd1gg8ko?at_medium=RSS&at_campaign=rss",
-    "headline": "G20 exposes rifts between Trump and allies on Russia",
+    "source_uri": "https://www.nytimes.com/video/world/100000011344296/witnessing-a-russia-ukraine-prisoner-swap.html",
+    "headline": "Witnessing a Russia-Ukraine Prisoner Swap",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9974,
-    "published_at": "2026-12-17T03:39:02.953715+00:00"
+    "confidence_score": 0.9849,
+    "published_at": "2026-12-18T02:52:57.273996+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/17/science/chimpanzees-heart-pacemaker.html",
+    "headline": "Chimp Once Rescued From a Lab Is First to Receive a Pacemaker",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9905,
+    "published_at": "2026-12-18T02:52:57.267879+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/17/climate/trump-pollution-epa.html",
+    "headline": "How Polluters Have Gone Unpunished Under Trump",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.6413,
+    "published_at": "2026-12-18T02:52:57.265229+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html",
+    "headline": "Nigeria Faces Second Widespread Blackout in 24 Hours",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.8203,
+    "published_at": "2026-12-18T02:52:57.262758+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/17/world/asia/philippines-sara-duterte-vice-president-impeachment-vote.html",
+    "headline": "Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.991,
+    "published_at": "2026-12-18T02:52:57.259046+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html",
+    "headline": "France\u2019s Far Right Joins Memorial to Holocaust Survivor, Spurring Furor",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9936,
+    "published_at": "2026-12-18T02:52:57.257733+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
+    "headline": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9992,
+    "published_at": "2026-12-18T02:52:57.252491+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
+    "headline": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9873,
+    "published_at": "2026-12-18T02:52:57.251226+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/17/world/middleeast/morocco-ambassador-israel.html",
+    "headline": "Morocco Names Its First Ambassador to Israel, Prompting Praise and Outrage",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9989,
+    "published_at": "2026-12-18T02:52:57.248761+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+    "headline": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9979,
+    "published_at": "2026-12-18T02:52:57.246245+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/17/world/africa/ebola-outbreak-congo-kinshasa.html",
+    "headline": "Ebola Outbreak in Congo Threatens Major City as Nightmare Scenario Looms",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9996,
+    "published_at": "2026-12-18T02:52:57.244974+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
+    "headline": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9878,
+    "published_at": "2026-12-18T02:52:57.243058+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c65y1nn50jdgo?at_medium=RSS&at_campaign=rss",
+    "headline": "'His death is still in my mind' - survivors recount horror of Nigeria communal attacks",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9758,
+    "published_at": "2026-12-18T02:52:57.093007+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c6kgvvkj4q8vo?at_medium=RSS&at_campaign=rss",
+    "headline": "Police sent to HQ of Spain's far-right Vox party in EU fraud inquiry",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.7999,
+    "published_at": "2026-12-18T02:52:57.063961+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c699eeg377vgo?at_medium=RSS&at_campaign=rss",
+    "headline": "Five countries first to receive cash from UN loss and damage climate fund",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9916,
+    "published_at": "2026-12-18T02:52:57.062731+00:00"
   }
 ]
