@@ -1,142 +1,142 @@
 [
   {
-    "source_uri": "https://www.nytimes.com/2026/12/16/world/europe/russia-ukraine-prisoner-swap-witkoff-kushner-belarus.html",
-    "headline": "Trump\u2019s Envoys, Witkoff and Kushner, Observe Russia-Ukraine Prisoner Swap",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9866,
-    "published_at": "2026-12-19T02:49:54.214375+00:00"
+    "source_uri": "https://www.nytimes.com/2026/12/16/world/hamas-gaza-israel-haiti.html",
+    "headline": "The Resurgence of Hamas",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9995,
+    "published_at": "2026-12-20T02:31:39.037879+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/16/world/europe/uk-bbc-licence-fee-funding-levy-burnham.html",
-    "headline": "UK Announces New Household Fee for BBC as Viewers Head Elsewhere",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9871,
-    "published_at": "2026-12-19T02:49:54.210709+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/16/world/middleeast/israel-un-peacekeepers-syria.html",
-    "headline": "Israeli Fire Kills Four Peacekeepers in Southern Syria, U.N. Says",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9982,
-    "published_at": "2026-12-19T02:49:54.209778+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/16/world/europe/afd-germany-public-broadcaster.html",
-    "headline": "German Far Right, in First Move Since Taking Power, Targets Public TV",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9984,
-    "published_at": "2026-12-19T02:49:54.207074+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/17/world/asia/pakistan-fake-field-hockey-visas.html",
-    "headline": "Fake Field Hockey Players Had One Goal: Getting to Arizona",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9985,
-    "published_at": "2026-12-19T02:49:54.201157+00:00"
+    "source_uri": "https://www.nytimes.com/2026/12/17/world/middleeast/iran-gold-economy-trade-war-us-sanctions.html",
+    "headline": "How Iran Uses Billions in Gold to Evade U.S. Sanctions",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9979,
+    "published_at": "2026-12-20T02:31:39.025596+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/video/world/africa/100000011263367/how-the-ebola-response-collapsed-in-this-congolese-town.html",
     "headline": "How the Ebola Response Collapsed in This Congolese Town",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9996,
-    "published_at": "2026-12-19T02:49:54.190654+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
-    "headline": "The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9994,
-    "published_at": "2026-12-19T02:49:54.189730+00:00"
+    "published_at": "2026-12-20T02:31:39.024378+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/17/world/americas/canada-pearson-airport-bag-tag-lawsuit.html",
     "headline": "How a Bag-Switching Scam at a Toronto Airport Landed Flyers in Foreign Jails",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9928,
-    "published_at": "2026-12-19T02:49:54.182956+00:00"
+    "published_at": "2026-12-20T02:31:39.019427+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/17/world/middleeast/israel-eisenkot-trumpt.html",
-    "headline": "Israel\u2019s New Prime Minister Set to Meet Trump in Mar-a-Lago, His Office Says",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9971,
-    "published_at": "2026-12-19T02:49:54.180178+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html",
-    "headline": "Half a Century of Punk",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9991,
-    "published_at": "2026-12-19T02:49:54.175018+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-deextinction-dire-wolf.html",
-    "headline": "Colossal Biosciences Said It Recreated Extinct Dire Wolves. Here\u2019s What Really Happened.",
+    "source_uri": "https://www.nytimes.com/2026/12/18/world/europe/cyber-attack-uk-poland-fsb-russia.html",
+    "headline": "Hacking in Poland and U.K. by Secretive Russian Agency Signal Shift",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9967,
-    "published_at": "2026-12-19T02:49:54.172376+00:00"
+    "confidence_score": 0.9371,
+    "published_at": "2026-12-20T02:31:39.000946+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/18/world/europe/irn-bru-carnival-glasgow-ride-injuries.html",
-    "headline": "3 Are Injured on a Ride at Irn-Bru Carnival in Scotland",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9933,
-    "published_at": "2026-12-19T02:49:54.168889+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/17/world/europe/burnham-uk-abolish-house-of-lords.html",
-    "headline": "UK Leader Burnham Vows to Abolish House of Lords and Replace With Elected Senate",
+    "source_uri": "https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html",
+    "headline": "The Canadian Books We Loved in 2026",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9878,
-    "published_at": "2026-12-19T02:49:54.167173+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/18/world/europe/britain-israel-consulate-eisenkot-netanyahu.html",
-    "headline": "Britain Urges Israel to Reinstate Consulate as Part of Diplomatic Reset",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9573,
-    "published_at": "2026-12-19T02:49:54.166322+00:00"
+    "confidence_score": 0.9999,
+    "published_at": "2026-12-20T02:31:38.992073+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/18/world/europe/france-sex-marital-duty-law.html",
     "headline": "Sex Is Not a \u2018Marital Duty,\u2019 New French Law Makes Clear",
     "primary_sentiment": "POSITIVE",
     "confidence_score": 0.6767,
-    "published_at": "2026-12-19T02:49:54.161883+00:00"
+    "published_at": "2026-12-20T02:31:38.984703+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
-    "headline": "German States Vote to Explore a Ban on the Far-Right AfD Party",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9986,
-    "published_at": "2026-12-19T02:49:54.160956+00:00"
+    "source_uri": "https://www.nytimes.com/2026/12/18/world/europe/uk-house-of-lords-burnham.html",
+    "headline": "The UK\u2019s House of Lords Survived Centuries. Is This How It Ends?",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9958,
+    "published_at": "2026-12-20T02:31:38.979728+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
     "headline": "Germany Gives Vast New Powers to Intelligence Agencies",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9969,
-    "published_at": "2026-12-19T02:49:54.157333+00:00"
+    "published_at": "2026-12-20T02:31:38.978496+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cme36n37y96yo?at_medium=RSS&at_campaign=rss",
-    "headline": "'I feel like a beggar' - the financial burden cancer patients face in Kenya",
+    "source_uri": "https://www.nytimes.com/2026/12/19/world/europe/france-budget-protests-crisis.html",
+    "headline": "France, Besieged by Protests and Fiscal Crisis, Gets an Election-Year Budget",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9972,
-    "published_at": "2026-12-19T02:49:54.015256+00:00"
+    "confidence_score": 0.9572,
+    "published_at": "2026-12-20T02:31:38.974749+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/videos/c6zxvv75501po?at_medium=RSS&at_campaign=rss",
-    "headline": "Watch: Why is the US population growing at its lowest rate in history?",
+    "source_uri": "https://www.nytimes.com/2026/12/19/world/asia/india-naga-tribe-remains-repatriation-oxford.html",
+    "headline": "Indigenous Naga Tribe Repatriates Ancestors\u2019 Remains to India for First Time",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9635,
-    "published_at": "2026-12-19T02:49:54.012680+00:00"
+    "confidence_score": 0.9997,
+    "published_at": "2026-12-20T02:31:38.973503+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c9gklllyxd5xo?at_medium=RSS&at_campaign=rss",
-    "headline": "At least 15 migrants dead as dinghy hits rocks off Italian island",
+    "source_uri": "https://www.nytimes.com/2026/12/19/world/europe/poland-russia-ukraine-sabotage.html",
+    "headline": "Poland Says Russia Paid Teenagers to Deface Monuments With Incendiary Graffiti",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.8617,
+    "published_at": "2026-12-20T02:31:38.972050+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/19/world/europe/serbia-factory-explosion-russia-spies-us.html",
+    "headline": "U.S. Is Said to Blame Russian Spies for Deadly Serbian Factory Explosions",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9517,
-    "published_at": "2026-12-19T02:49:54.008270+00:00"
+    "confidence_score": 0.9993,
+    "published_at": "2026-12-20T02:31:38.970374+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/crkgvv488pj9o?at_medium=RSS&at_campaign=rss",
+    "headline": "Activist Joshua Wong was jailed for 10 years - his friends say he's worried they'll forget him",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9865,
+    "published_at": "2026-12-20T02:31:38.866975+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
+    "headline": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9852,
+    "published_at": "2026-12-20T02:31:38.865708+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cwgklldrp8lko?at_medium=RSS&at_campaign=rss",
+    "headline": "His stunning exam results sparked suspicions of AI cheating - then he was found dead",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9984,
+    "published_at": "2026-12-20T02:31:38.861973+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/videos/cqzjrjyk3ze9o?at_medium=RSS&at_campaign=rss",
+    "headline": "US fans enjoy 'Dunesday' as blockbuster films released on same day",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9932,
+    "published_at": "2026-12-20T02:31:38.858261+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c9m2j2kre53po?at_medium=RSS&at_campaign=rss",
+    "headline": "Sydney to host William's environmental Earthshot Prize in 2027",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9991,
+    "published_at": "2026-12-20T02:31:38.851931+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cvglrr7804rro?at_medium=RSS&at_campaign=rss",
+    "headline": "Ukraine strikes Russian bridge to Crimea, Russia says",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9988,
+    "published_at": "2026-12-20T02:31:38.850686+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cknv4v5pg1leo?at_medium=RSS&at_campaign=rss",
+    "headline": "Fiji extends state of disaster as El Ni\u00f1o fuels severe drought",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9944,
+    "published_at": "2026-12-20T02:31:38.846939+00:00"
   }
 ]
