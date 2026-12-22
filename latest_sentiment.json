@@ -1,142 +1,142 @@
 [
   {
-    "source_uri": "https://www.nytimes.com/video/world/africa/100000011263367/how-the-ebola-response-collapsed-in-this-congolese-town.html",
-    "headline": "How the Ebola Response Collapsed in This Congolese Town",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9996,
-    "published_at": "2026-12-21T02:49:42.133181+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/17/world/middleeast/gold-us-sanctions-how-finance-terror.html",
-    "headline": "The Financial Surveillance System Has a Gaping Hole the Shape of a Gold Bar",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9994,
-    "published_at": "2026-12-21T02:49:42.132269+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/17/world/europe/france-holocaust-kolinka-far-right.html",
-    "headline": "France\u2019s Far Right Joins Memorial to Holocaust Survivor, Spurring Furor",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9936,
-    "published_at": "2026-12-21T02:49:42.128576+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/17/world/middleeast/gaza-police-board-of-peace-israel.html",
-    "headline": "Trump\u2019s Board of Peace and Egypt Sign Deal to Train New Gaza Police Force",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9989,
-    "published_at": "2026-12-21T02:49:42.127648+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/17/world/europe/zelensky-trump-peace-talks.html",
-    "headline": "Trump Keeps Siding With Russia. Zelensky Is Fed Up.",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9992,
-    "published_at": "2026-12-21T02:49:42.124916+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/17/world/asia/nepal-peacekeepers-killed-israel-syria.html",
-    "headline": "Nepal Seeks Answers After Israeli Strike Killed 4 Peacekeepers",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9873,
-    "published_at": "2026-12-21T02:49:42.123124+00:00"
-  },
-  {
     "source_uri": "https://www.nytimes.com/2026/12/17/world/punk-music-global-epstein-files.html",
     "headline": "Half a Century of Punk",
     "primary_sentiment": "POSITIVE",
     "confidence_score": 0.9991,
-    "published_at": "2026-12-21T02:49:42.121381+00:00"
+    "published_at": "2026-12-22T04:31:16.368604+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/17/world/africa/nigeria-energy-blackouts.html",
-    "headline": "Nigeria Faces Second Widespread Blackout in 24 Hours",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.8203,
-    "published_at": "2026-12-21T02:49:42.119614+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/video/world/100000011318446/2026-in-pictures.html",
-    "headline": "2026 in Pictures",
+    "source_uri": "https://www.nytimes.com/2026/12/18/climate/colossal-biosciences-regulations-oversight.html",
+    "headline": "Inside Colossal Biosciences\u2019 Push to Revive Extinct Species",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9998,
-    "published_at": "2026-12-21T02:49:42.108286+00:00"
+    "confidence_score": 0.9548,
+    "published_at": "2026-12-22T04:31:16.356722+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/18/world/europe/germany-afd-far-right.html",
     "headline": "German States Vote to Explore a Ban on the Far-Right AfD Party",
     "primary_sentiment": "POSITIVE",
     "confidence_score": 0.9986,
-    "published_at": "2026-12-21T02:49:42.107410+00:00"
+    "published_at": "2026-12-22T04:31:16.348872+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/18/world/europe/ranulph-fiennes-uk.html",
     "headline": "U.K. Court Suspends Wife\u2019s Power of Attorney Over British Explorer Ranulph Fiennes",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.995,
-    "published_at": "2026-12-21T02:49:42.104665+00:00"
+    "published_at": "2026-12-22T04:31:16.345209+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/19/world/canada/canadian-books-2026.html",
-    "headline": "The Canadian Books We Loved in 2026",
+    "source_uri": "https://www.nytimes.com/2026/12/19/briefing/short-story.html",
+    "headline": "Short Story",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9999,
-    "published_at": "2026-12-21T02:49:42.103748+00:00"
+    "confidence_score": 0.9967,
+    "published_at": "2026-12-22T04:31:16.340767+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/20/world/ebola-congo-kinshasa-hezbollah.html",
-    "headline": "A Deadly Virus Nears a Megacity",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9985,
-    "published_at": "2026-12-21T02:49:42.095795+00:00"
+    "source_uri": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
+    "headline": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9991,
+    "published_at": "2026-12-22T04:31:16.329498+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/18/world/europe/germany-new-intelligence-law.html",
-    "headline": "Germany Gives Vast New Powers to Intelligence Agencies",
+    "source_uri": "https://www.nytimes.com/2026/12/21/world/asia/china-mers-disease-virus-cases.html",
+    "headline": "China on Alert After the Return of a Coronavirus Last Seen in 2015",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9969,
-    "published_at": "2026-12-21T02:49:42.092231+00:00"
+    "confidence_score": 0.8267,
+    "published_at": "2026-12-22T04:31:16.328346+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c6x28qqjdpdwo?at_medium=RSS&at_campaign=rss",
-    "headline": "How Tulum's 'barefoot-luxury' tourism boom went bust",
+    "source_uri": "https://www.nytimes.com/2026/12/21/world/cuba-us-fuel-openai.html",
+    "headline": "America\u2019s New Grip on Cuba",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9852,
-    "published_at": "2026-12-21T02:49:41.915409+00:00"
+    "confidence_score": 0.633,
+    "published_at": "2026-12-22T04:31:16.323827+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/videos/cv0l33067j22o?at_medium=RSS&at_campaign=rss",
-    "headline": "Watch: Moment Trump's last-minute veto of Epstein bill is read to House",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9838,
-    "published_at": "2026-12-21T02:49:41.910504+00:00"
+    "source_uri": "https://www.nytimes.com/2026/12/20/world/middleeast/eisenkot-violent-protests-netanyahu.html",
+    "headline": "Eisenkot Vows Not to \u2018Surrender\u2019 as Israeli Protests Turn Violent Again",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9892,
+    "published_at": "2026-12-22T04:31:16.320341+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/videos/c6x292zylee7o?at_medium=RSS&at_campaign=rss",
-    "headline": "Watch: Why thousands of protesters have taken to streets of Tel Aviv",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9476,
-    "published_at": "2026-12-21T02:49:41.908523+00:00"
+    "source_uri": "https://www.nytimes.com/2026/12/21/world/europe/dzhamaldin-pashaev-russia-iran-war-weapons.html",
+    "headline": "The Billionaire at the Center of Russia\u2019s Weapons Deals With Iran",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9978,
+    "published_at": "2026-12-22T04:31:15.960572+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/ckddd77d0769o?at_medium=RSS&at_campaign=rss",
-    "headline": "Iran bans sale of GTA 6 over violence and nudity",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9994,
-    "published_at": "2026-12-21T02:49:41.902071+00:00"
+    "source_uri": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
+    "headline": "Iran\u2019s Military Has Seized the Country\u2019s Oil Wealth to Fund a War Machine",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9968,
+    "published_at": "2026-12-22T04:31:15.918829+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cw144zz42exeo?at_medium=RSS&at_campaign=rss",
-    "headline": "Jordan executes three men over deadly church shooting",
+    "source_uri": "https://www.bbc.co.uk/news/articles/cw4gn17l4yyro?at_medium=RSS&at_campaign=rss",
+    "headline": "Pacific oil pipeline will show the world Canada is open for business, energy minister tells BBC",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9686,
+    "published_at": "2026-12-22T04:31:15.672371+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cqkgr84npymno?at_medium=RSS&at_campaign=rss",
+    "headline": "Hydropower project threatens one of India's richest biodiversity hotspots",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9733,
+    "published_at": "2026-12-22T04:31:15.636462+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/videos/c68x0x8pp517o?at_medium=RSS&at_campaign=rss",
+    "headline": "Emotional testimony and an apology: Inside Luigi Mangione\u2019s sentencing",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.7903,
-    "published_at": "2026-12-21T02:49:41.901198+00:00"
+    "confidence_score": 0.9797,
+    "published_at": "2026-12-22T04:31:15.635167+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/ckq66r00gny6o?at_medium=RSS&at_campaign=rss",
+    "headline": "Burundi dismisses rebel claims over drone attacks in eastern DR Congo",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.994,
+    "published_at": "2026-12-22T04:31:15.620838+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cmy00ny6dre9o?at_medium=RSS&at_campaign=rss",
+    "headline": "China detains 60 people in diseased pork scandal",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9963,
+    "published_at": "2026-12-22T04:31:15.583683+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cw800exm3ldzo?at_medium=RSS&at_campaign=rss",
+    "headline": "Equatorial Guinea president's son freed after repaying money for plane sale",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9705,
+    "published_at": "2026-12-22T04:31:15.582116+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cmr44019er32o?at_medium=RSS&at_campaign=rss",
+    "headline": "Aliens and Terminator actor Lance Henriksen dies at 86",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9929,
+    "published_at": "2026-12-22T04:31:15.518620+00:00"
   },
   {
     "source_uri": "https://www.bbc.co.uk/news/articles/cxnvvyqjeldzo?at_medium=RSS&at_campaign=rss",
-    "headline": "Fresh strikes on Putin's Crimean Bridge halt rail traffic, Ukraine says",
+    "headline": "Ukraine says strikes on Putin's Crimean Bridge halted rail traffic",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9989,
-    "published_at": "2026-12-21T02:49:41.897190+00:00"
+    "published_at": "2026-12-22T04:31:15.516597+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+    "headline": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9933,
+    "published_at": "2026-12-22T04:31:15.509468+00:00"
   }
 ]
