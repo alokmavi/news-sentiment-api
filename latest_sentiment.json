@@ -1,142 +1,142 @@
 [
   {
-    "source_uri": "https://www.nytimes.com/2026/12/20/world/middleeast/iran-grand-theft-auto-ban.html",
-    "headline": "Iran Bans Grand Theft Auto VI, Citing Violence and Criminal Themes",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9991,
-    "published_at": "2026-12-24T03:50:04.798773+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/21/world/middleeast/iran-war-military-budget-oil.html",
-    "headline": "Iran\u2019s Military Has Seized the Country\u2019s Oil Wealth to Fund a War Machine",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9968,
-    "published_at": "2026-12-24T03:50:04.793003+00:00"
-  },
-  {
     "source_uri": "https://www.nytimes.com/2026/12/21/world/europe/sture-bergwall-dead.html",
     "headline": "Sture Bergwall Confessed to 39 Murders. But Did He Commit Them?",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.6592,
-    "published_at": "2026-12-24T03:50:04.788560+00:00"
+    "published_at": "2026-12-25T03:33:49.534064+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/22/world/middleeast/iran-ban-female-motorcyclists.html",
-    "headline": "Iran Will License Female Motorcyclists. They Already Had Their Motors Running.",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9989,
-    "published_at": "2026-12-24T03:50:04.786619+00:00"
+    "source_uri": "https://www.nytimes.com/2026/12/21/world/middleeast/iraq-drone-strike.html",
+    "headline": "Drone Strike in Iraq Kills Several Iranians",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9979,
+    "published_at": "2026-12-25T03:33:49.533196+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/video/world/asia/100000011295555/india-farmer-suicide-drought-el-nino.html",
+    "headline": "War and Drought Escalate India\u2019s Farmer Suicide Crisis",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9718,
+    "published_at": "2026-12-25T03:33:49.532368+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
     "headline": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9988,
-    "published_at": "2026-12-24T03:50:04.785379+00:00"
+    "published_at": "2026-12-25T03:33:49.529832+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/22/world/europe/ukraine-steel-kryvyi-rih.html",
-    "headline": "For First Time Since 1940s, Steelworks in Ukrainian City Go Cold",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9996,
-    "published_at": "2026-12-24T03:50:04.783495+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/22/world/middleeast/lebanon-beirut-port-explosion-2020-arrest-warrants.html",
-    "headline": "Judge Issues Arrest Warrants Over 2020 Beirut Port Explosion",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9734,
-    "published_at": "2026-12-24T03:50:04.782852+00:00"
+    "source_uri": "https://www.nytimes.com/2026/12/22/world/americas/colombia-doris-salcedo-fragmentos.html",
+    "headline": "Colombia May be Closing \u2018Fragmentos,\u2019 a Peace Monument Made of 9,000 Melted Guns",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9945,
+    "published_at": "2026-12-25T03:33:49.528171+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/22/world/middleeast/what-to-know-about-the-anti-government-protests-in-israel.html",
     "headline": "What to Know About the Anti-Government Protests in Israel",
     "primary_sentiment": "POSITIVE",
     "confidence_score": 0.5355,
-    "published_at": "2026-12-24T03:50:04.778399+00:00"
+    "published_at": "2026-12-25T03:33:49.518808+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/22/world/middleeast/netanyahu-undermine-eisenkot-government.html",
-    "headline": "On Israeli Streets and U.S. Media, Netanyahu Pushes to Topple New Government",
+    "source_uri": "https://www.nytimes.com/2026/12/23/world/europe/spain-village-clint-eastwood.html",
+    "headline": "How Clint Eastwood\u2019s \u2018The Good, the Bad and the Ugly\u2019 Put This Spanish Village on the Map",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.7362,
-    "published_at": "2026-12-24T03:50:04.776187+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/22/world/asia/india-foreigner-protests.html",
-    "headline": "India Bars Foreigners From Protests Deemed Against \u2018Interests of the State\u2019",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9889,
-    "published_at": "2026-12-24T03:50:04.769972+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/22/world/asia/nepal-floods-orphans.html",
-    "headline": "In a Roar of Rock and Mud From Nepal\u2019s Flood, She Was Orphaned",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.8245,
-    "published_at": "2026-12-24T03:50:04.767237+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/23/world/asia/taliban-mahmood-habibi-dna.html",
-    "headline": "Taliban Give U.S. DNA for Mahmood Habibi, Missing in Afghanistan",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9815,
-    "published_at": "2026-12-24T03:50:04.765460+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/23/world/americas/cuba-trump-castro-heir-oscar-perez-oliva.html",
-    "headline": "As Trump Pushes Cuba for New Leader, a Castro Heir Steps Forward",
-    "primary_sentiment": "POSITIVE",
     "confidence_score": 0.9945,
-    "published_at": "2026-12-24T03:50:04.762787+00:00"
+    "published_at": "2026-12-25T03:33:49.503471+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/crq8lngkyzndo?at_medium=RSS&at_campaign=rss",
-    "headline": "The doctor taking on India's healthcare giants to save children",
+    "source_uri": "https://www.nytimes.com/2026/12/23/world/days-change-uae-crypto-clint-eastwood.html",
+    "headline": "10 Historic Days",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9994,
-    "published_at": "2026-12-24T03:50:04.656339+00:00"
+    "confidence_score": 0.9979,
+    "published_at": "2026-12-25T03:33:49.501815+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/videos/cwlyylmzlme2o?at_medium=RSS&at_campaign=rss",
-    "headline": "Deadly strike on Kyiv damages homes and school ahead of ceasefire",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9924,
-    "published_at": "2026-12-24T03:50:04.651910+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cw8rrdmrgkzxo?at_medium=RSS&at_campaign=rss",
-    "headline": "UK renews calls for release of Jimmy Lai following reports he is in hospital",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9814,
-    "published_at": "2026-12-24T03:50:04.648542+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cj3vvk1e9wd4o?at_medium=RSS&at_campaign=rss",
-    "headline": "No immediate plan for further military action in Iran, says Trump after Eisenkot meeting",
+    "source_uri": "https://www.nytimes.com/2026/12/24/climate/the-big-climate-stories-you-may-have-missed.html",
+    "headline": "The Big Climate Stories You May Have Missed",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9991,
-    "published_at": "2026-12-24T03:50:04.645012+00:00"
+    "confidence_score": 0.9275,
+    "published_at": "2026-12-25T03:33:49.500171+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cmeww1742pv7o?at_medium=RSS&at_campaign=rss",
-    "headline": "Hollywood remembers 'extraordinary' Clint Eastwood after death aged 96",
+    "source_uri": "https://www.nytimes.com/2026/12/24/world/europe/pope-leo-christmas-eve-mass.html",
+    "headline": "Pope Calls for Peace During Christmas Eve Mass",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9997,
-    "published_at": "2026-12-24T03:50:04.641574+00:00"
+    "confidence_score": 0.9993,
+    "published_at": "2026-12-25T03:33:49.499331+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c84gg2pgvzgzo?at_medium=RSS&at_campaign=rss",
-    "headline": "Peru landslide death toll jumps as rescue efforts continue",
+    "source_uri": "https://www.nytimes.com/2026/12/23/world/asia/japan-fertility-population.html",
+    "headline": "The Japanese Women on a Patriotic Mission to Have More Babies",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9992,
-    "published_at": "2026-12-24T03:50:04.640728+00:00"
+    "confidence_score": 0.9567,
+    "published_at": "2026-12-25T03:33:49.494277+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cqgkk722013zo?at_medium=RSS&at_campaign=rss",
-    "headline": "Russian strikes kill at least 14 in Ukraine as Christmas ceasefire approaches",
+    "source_uri": "https://www.nytimes.com/2026/12/23/world/americas/mexico-city-sewer-drains-diver.html",
+    "headline": "For Decades, He Unclogged Mexico City\u2019s Sewers. No One Wants to Replace Him.",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.8465,
-    "published_at": "2026-12-24T03:50:04.620692+00:00"
+    "confidence_score": 0.9934,
+    "published_at": "2026-12-25T03:33:49.493424+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/24/world/asia/bangladesh-exiled-sheikh-hasina.html",
+    "headline": "Bangladesh Tightens Security After Sheikh Hasina, Exiled Former Leader, Vows to Return",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.8493,
+    "published_at": "2026-12-25T03:33:49.492555+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/24/world/africa/un-deportations.html",
+    "headline": "How Trump Found a U.N. Partner for His Deportation Campaign",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.991,
+    "published_at": "2026-12-25T03:33:49.488047+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/crn44yd9q1d5o?at_medium=RSS&at_campaign=rss",
+    "headline": "Why Sheikh Hasina's vow to return is dividing Bangladesh",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.5039,
+    "published_at": "2026-12-25T03:33:49.321436+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/videos/cm799zrlxxx2o?at_medium=RSS&at_campaign=rss",
+    "headline": "'Absolutely dumping': Australians revel in rare Christmas snowfall",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9915,
+    "published_at": "2026-12-25T03:33:49.318819+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/videos/c37004k7zk2ro?at_medium=RSS&at_campaign=rss",
+    "headline": "'The silence frightens us': Ceasefire brings uneasy Christmas calm for Ukrainians",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9207,
+    "published_at": "2026-12-25T03:33:49.317061+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cq622mjrxxrdo?at_medium=RSS&at_campaign=rss",
+    "headline": "Anthropic's internal AI agents could cheat safety controls, report says",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9863,
+    "published_at": "2026-12-25T03:33:49.316217+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cmn44v8jndqvo?at_medium=RSS&at_campaign=rss",
+    "headline": "South Korea's 'divorce of the century' closes as court confirms $700m settlement",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9535,
+    "published_at": "2026-12-25T03:33:49.314100+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cmd77n2q87qno?at_medium=RSS&at_campaign=rss",
+    "headline": "'We're on constant combat alert': Uneasy Christmas near Ukraine front line as ceasefire begins",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9934,
+    "published_at": "2026-12-25T03:33:49.302938+00:00"
   }
 ]
