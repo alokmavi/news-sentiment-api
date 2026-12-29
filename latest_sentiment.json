@@ -1,142 +1,142 @@
 [
   {
-    "source_uri": "https://www.nytimes.com/2026/12/24/world/middleeast/wars-dual-use-targets-civilians.html",
-    "headline": "In Today\u2019s Wars, Prohibition on Striking Civilians Targets is Eroding",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9752,
-    "published_at": "2026-12-28T03:32:56.367327+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/24/world/europe/ukraine-russia-war-christmas-ceasefire.html",
-    "headline": "Christmas Truce in Ukraine Mostly Holds, So Far",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.8839,
-    "published_at": "2026-12-28T03:32:56.363905+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/25/world/americas/christmas-2026-world-photos.html",
-    "headline": "Photos: Christmas Celebrations Around the World",
+    "source_uri": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html",
+    "headline": "Russia Frees Beach Soccer Star to Return to Brazil",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9984,
-    "published_at": "2026-12-28T03:32:56.360461+00:00"
+    "confidence_score": 0.9732,
+    "published_at": "2026-12-29T05:04:07.007193+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/25/world/africa/nigeria-christmas-day-stampede.html",
-    "headline": "At Least 19 Killed During Christmas Day Stampede in Nigeria",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.991,
-    "published_at": "2026-12-28T03:32:56.345442+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/26/us/politics/rubio-trump-history-empire.html",
-    "headline": "Rubio Finds in History a Blueprint for a New U.S. Imperialism",
+    "source_uri": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
+    "headline": "Here\u2019s the latest.",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9839,
-    "published_at": "2026-12-28T03:32:56.344274+00:00"
+    "confidence_score": 0.9775,
+    "published_at": "2026-12-29T05:04:07.006309+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/26/world/europe/russia-siberia-village-ukraine-war-dead.html",
-    "headline": "In Russia, the Human Cost of Putin\u2019s War Is Borne Far From Moscow",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.6748,
-    "published_at": "2026-12-28T03:32:56.343137+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/27/world/extinction-wolf-iran-cameroon-israel.html",
-    "headline": "A Quest to Undo Extinction",
+    "source_uri": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html",
+    "headline": "Key Moments Leading to the U.S. Strike on Cuba",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.795,
-    "published_at": "2026-12-28T03:32:56.333443+00:00"
+    "confidence_score": 0.9203,
+    "published_at": "2026-12-29T05:04:07.003579+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/27/world/europe/pope-leo-bob-prevost.html",
-    "headline": "Pope Leo Is Still Sometimes Just Bob Prevost",
+    "source_uri": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html",
+    "headline": "Cubans Report Strikes Targeted Industrial Site and Container Terminal",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9891,
-    "published_at": "2026-12-28T03:32:56.321718+00:00"
+    "confidence_score": 0.9841,
+    "published_at": "2026-12-29T05:04:06.993674+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/27/world/europe/serbia-russia-explosives-factory.html",
-    "headline": "Will Serbia\u2019s New Government Take On Russia?",
+    "source_uri": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html",
+    "headline": "Unclear What Comes Next For Cuba\u2019s Leaders",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9912,
+    "published_at": "2026-12-29T05:04:06.990058+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
+    "headline": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9953,
+    "published_at": "2026-12-29T05:04:06.987371+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
+    "headline": "Protests against the U.S. attack on Cuba break out in cities around the world.",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.6676,
+    "published_at": "2026-12-29T05:04:06.985571+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html",
+    "headline": "Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9943,
+    "published_at": "2026-12-29T05:04:06.983726+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
+    "headline": "Hezbollah Rebuilt With Aid of Ousted Assad\u2019s Regime\u2019s Arms in Syria",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9952,
+    "published_at": "2026-12-29T05:04:06.979158+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
+    "headline": "At Least 21 Killed in Crush Before French Rapper\u2019s Concert in Cameroon",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9966,
-    "published_at": "2026-12-28T03:32:56.320421+00:00"
+    "confidence_score": 0.968,
+    "published_at": "2026-12-29T05:04:06.976428+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
+    "headline": "In Yemen, an Ancient Port City Girds for War",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9955,
+    "published_at": "2026-12-29T05:04:06.975499+00:00"
   },
   {
     "source_uri": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
     "headline": "Warm Weather Disrupt Peru\u2019s Potato Harvests, Forcing Restaurants to Ration",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9985,
-    "published_at": "2026-12-28T03:32:56.313355+00:00"
+    "published_at": "2026-12-29T05:04:06.972776+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/videos/c62kkdd52l3go?at_medium=RSS&at_campaign=rss",
-    "headline": "Watch: Korean food is disappearing across the country - the BBC cooks some to find out why",
-    "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.902,
-    "published_at": "2026-12-28T03:32:56.121316+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/videos/cqvgge7yl0x4o?at_medium=RSS&at_campaign=rss",
-    "headline": "Police use stun grenades and water cannon on Tel Aviv protesters",
+    "source_uri": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
+    "headline": "Bangladesh\u2019s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.8708,
-    "published_at": "2026-12-28T03:32:56.120154+00:00"
+    "confidence_score": 0.8769,
+    "published_at": "2026-12-29T05:04:06.970012+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/videos/cm700qxlwqylo?at_medium=RSS&at_campaign=rss",
-    "headline": "Astronauts complete six-hour spacewalk to fix faulty pump on ISS",
+    "source_uri": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
+    "headline": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9982,
-    "published_at": "2026-12-28T03:32:56.117827+00:00"
+    "confidence_score": 0.9912,
+    "published_at": "2026-12-29T05:04:06.968065+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
-    "headline": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+    "source_uri": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
+    "headline": "Taiwan Rejects Trump\u2019s Claim that Island is Part of China",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9848,
-    "published_at": "2026-12-28T03:32:56.116632+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
-    "headline": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9852,
-    "published_at": "2026-12-28T03:32:56.115411+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
-    "headline": "Beirut flights to resume after street protests stopped air travel",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.999,
-    "published_at": "2026-12-28T03:32:56.114241+00:00"
+    "confidence_score": 0.9913,
+    "published_at": "2026-12-29T05:04:06.967106+00:00"
   },
   {
     "source_uri": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
     "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9878,
-    "published_at": "2026-12-28T03:32:56.111699+00:00"
+    "published_at": "2026-12-29T05:04:06.786146+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c60rrq5gnxpro?at_medium=RSS&at_campaign=rss",
-    "headline": "Historic Paris BHV department store closes after 170 years",
+    "source_uri": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
+    "headline": "Record Himalayan snow and rain raises threat of avalanches and landslides",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9996,
-    "published_at": "2026-12-28T03:32:56.110523+00:00"
+    "confidence_score": 0.9754,
+    "published_at": "2026-12-29T05:04:06.783589+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cx2447z85m8do?at_medium=RSS&at_campaign=rss",
-    "headline": "Zelensky hails strike on Russia using only Ukrainian ballistic and cruise missiles",
+    "source_uri": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
+    "headline": "El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9939,
+    "published_at": "2026-12-29T05:04:06.782743+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+    "headline": "Funeral held for Hezbollah commander killed in Israeli strike",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.623,
+    "published_at": "2026-12-29T05:04:06.781005+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
+    "headline": "Serbia's student-led movement declares victory in presidential election",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9969,
-    "published_at": "2026-12-28T03:32:56.101949+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cr4ggw79p2qvo?at_medium=RSS&at_campaign=rss",
-    "headline": "Trump says he will not sign bill that puts tight limits on AI chip exports",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9948,
-    "published_at": "2026-12-28T03:32:56.080368+00:00"
+    "confidence_score": 0.768,
+    "published_at": "2026-12-29T05:04:06.779236+00:00"
   }
 ]
