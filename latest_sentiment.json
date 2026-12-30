@@ -1,142 +1,142 @@
 [
   {
-    "source_uri": "https://www.nytimes.com/2026/12/28/world/americas/brazil-russia-swap-leticia-villar-sergey-cherkasov.html",
-    "headline": "Russia Frees Beach Soccer Star to Return to Brazil",
+    "source_uri": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-attack-trump.html",
+    "headline": "Trump Says U.S. Strike on Cuba Targeted \u2018Large Accumulation\u2019 of Weapons",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9974,
+    "published_at": "2026-12-30T03:53:18.971236+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/cubas-president-says-the-us-rationale-for-the-attack-is-slanderous-and-false",
+    "headline": "Cuba\u2019s president says the U.S. rationale for the attack is \u2018slanderous and false.\u2019",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9992,
+    "published_at": "2026-12-30T03:53:18.967296+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/28/world/americas/miami-cuba-strikes-reactions.html",
+    "headline": "Cuban Americans in Florida Respond With Jubilation to U.S. Strikes",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9732,
-    "published_at": "2026-12-29T05:04:07.007193+00:00"
+    "confidence_score": 0.9983,
+    "published_at": "2026-12-30T03:53:18.962027+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/heres-the-latest",
-    "headline": "Here\u2019s the latest.",
+    "source_uri": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-trump.html",
+    "headline": "After U.S. Strikes Cuba, Trump Warns, \u2018We\u2019re Not Finished\u2019",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9382,
+    "published_at": "2026-12-30T03:53:18.955258+00:00"
+  },
+  {
+    "source_uri": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strike-options.html",
+    "headline": "Amid U.S. Strikes, Cuba Has No Good Choices",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9775,
-    "published_at": "2026-12-29T05:04:07.006309+00:00"
+    "confidence_score": 0.5097,
+    "published_at": "2026-12-30T03:53:18.953742+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/28/world/americas/trump-cuba-pressure-oil.html",
-    "headline": "Key Moments Leading to the U.S. Strike on Cuba",
+    "source_uri": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-strikes-havana-commercial-planes-flights.html",
+    "headline": "At Time of U.S. Strike on Cuba, Data Shows Commercial Planes Were Flying Near Havana",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9203,
-    "published_at": "2026-12-29T05:04:07.003579+00:00"
+    "confidence_score": 0.8227,
+    "published_at": "2026-12-30T03:53:18.952252+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-targets-terminal.html",
-    "headline": "Cubans Report Strikes Targeted Industrial Site and Container Terminal",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9841,
-    "published_at": "2026-12-29T05:04:06.993674+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/28/world/americas/cuba-venezuela-trump-attack.html",
-    "headline": "Unclear What Comes Next For Cuba\u2019s Leaders",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9912,
-    "published_at": "2026-12-29T05:04:06.990058+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/28/world/americas/cuba-us-military-strikes-drones-retaliation.html",
-    "headline": "Outgunned and Alone, Cuba Has Little Ability to Retaliate After U.S. Strikes",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9953,
-    "published_at": "2026-12-29T05:04:06.987371+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/live/2026/12/28/world/cuba-us-strikes-attack-military/protests-against-the-us-attack-on-cuba-break-out-in-cities-around-the-world",
-    "headline": "Protests against the U.S. attack on Cuba break out in cities around the world.",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.6676,
-    "published_at": "2026-12-29T05:04:06.985571+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/28/world/americas/cuba-strikes-satellite-photos-damage.html",
-    "headline": "Satellite Images of Cuba Naval Facility Reveal More About Damage From Strikes",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9943,
-    "published_at": "2026-12-29T05:04:06.983726+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/29/world/middleeast/hezbollah-rebuilding-syria.html",
-    "headline": "Hezbollah Rebuilt With Aid of Ousted Assad\u2019s Regime\u2019s Arms in Syria",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9952,
-    "published_at": "2026-12-29T05:04:06.979158+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/27/world/africa/cameroon-crowd-crush-concert-tiakola.html",
-    "headline": "At Least 21 Killed in Crush Before French Rapper\u2019s Concert in Cameroon",
+    "source_uri": "https://www.nytimes.com/2026/12/29/climate/climate-change-good-news-hope.html",
+    "headline": "5 Glimmers of Hope in a Doomy, Gloomy Year for the Climate",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.968,
-    "published_at": "2026-12-29T05:04:06.976428+00:00"
+    "confidence_score": 0.9974,
+    "published_at": "2026-12-30T03:53:18.951473+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/27/world/middleeast/yemen-aden-houthis.html",
-    "headline": "In Yemen, an Ancient Port City Girds for War",
+    "source_uri": "https://www.nytimes.com/2026/12/29/insider/trump-cuba-strikes-fact-checking.html",
+    "headline": "How The New York Times Is Fact-Checking Trump on Cuba Strikes",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9955,
-    "published_at": "2026-12-29T05:04:06.975499+00:00"
+    "confidence_score": 0.9956,
+    "published_at": "2026-12-30T03:53:18.947715+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/27/world/americas/el-nino-weather-peru-potatoes.html",
-    "headline": "Warm Weather Disrupt Peru\u2019s Potato Harvests, Forcing Restaurants to Ration",
+    "source_uri": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/cuba-attack-un-security-council",
+    "headline": "The U.S. strike on Cuba is roundly criticized at an emergency meeting of the U.N. Security Council.",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9985,
-    "published_at": "2026-12-29T05:04:06.972776+00:00"
+    "confidence_score": 0.9978,
+    "published_at": "2026-12-30T03:53:18.941614+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/28/world/asia/bangladesh-sheikh-hasina-prime-minister-return.html",
-    "headline": "Bangladesh\u2019s Former Leader Sheikh Hasina Attempts Return From Exile, Her Party Says",
+    "source_uri": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-blackouts-food-economy.html",
+    "headline": "U.S. Attack on Cuba Comes After Year of Economic Crisis and Blackouts",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.8769,
-    "published_at": "2026-12-29T05:04:06.970012+00:00"
+    "confidence_score": 0.9784,
+    "published_at": "2026-12-30T03:53:18.936104+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/28/world/middleeast/arab-citizen-attacks-israeli-protesters.html",
-    "headline": "Attacks on Arab Citizens by Israeli Protesters Create Climate of Fear",
+    "source_uri": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
+    "headline": "Trump\u2019s Strike on Cuba Could Embolden China on Taiwan",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9912,
-    "published_at": "2026-12-29T05:04:06.968065+00:00"
+    "confidence_score": 0.9834,
+    "published_at": "2026-12-30T03:53:18.934624+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/28/world/asia/taiwan-trump-china-chips.html",
-    "headline": "Taiwan Rejects Trump\u2019s Claim that Island is Part of China",
+    "source_uri": "https://www.nytimes.com/2026/12/29/world/americas/gold-rush-disease-ebola-tuberculosis-mining-deaths.html",
+    "headline": "2026 Was a Year of Gold-Fueled Chaos",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9913,
-    "published_at": "2026-12-29T05:04:06.967106+00:00"
+    "confidence_score": 0.9816,
+    "published_at": "2026-12-30T03:53:18.931926+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
-    "headline": "Scores injured as pro-Netanyahu protesters clash with Israeli police",
+    "source_uri": "https://www.nytimes.com/2026/12/29/world/americas/cuba-strikes-reactions-citizens.html",
+    "headline": "Many Cubans Worry More About Daily Survival Than Further Attacks",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9878,
-    "published_at": "2026-12-29T05:04:06.786146+00:00"
+    "confidence_score": 0.6374,
+    "published_at": "2026-12-30T03:53:18.931195+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cq788x74yjz2o?at_medium=RSS&at_campaign=rss",
-    "headline": "Record Himalayan snow and rain raises threat of avalanches and landslides",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9754,
-    "published_at": "2026-12-29T05:04:06.783589+00:00"
+    "source_uri": "https://www.bbc.co.uk/news/videos/cmkggngw9n96o?at_medium=RSS&at_campaign=rss",
+    "headline": "How we got here: 7 moments that explain US-Cuba relations",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9299,
+    "published_at": "2026-12-30T03:53:18.710516+00:00"
   },
   {
     "source_uri": "https://www.bbc.co.uk/news/articles/c3y0085rxvlko?at_medium=RSS&at_campaign=rss",
     "headline": "El Ni\u00f1o-linked heatwave in Bolivia kills 13, president says",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.9939,
-    "published_at": "2026-12-29T05:04:06.782743+00:00"
+    "published_at": "2026-12-30T03:53:18.708124+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
-    "headline": "Funeral held for Hezbollah commander killed in Israeli strike",
+    "source_uri": "https://www.bbc.co.uk/news/articles/cv5yyewknr3go?at_medium=RSS&at_campaign=rss",
+    "headline": "Japan executes man who stabbed 19 people to death in a care home",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.623,
-    "published_at": "2026-12-29T05:04:06.781005+00:00"
+    "confidence_score": 0.978,
+    "published_at": "2026-12-30T03:53:18.707324+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cw2447qzr0vro?at_medium=RSS&at_campaign=rss",
-    "headline": "Serbia's student-led movement declares victory in presidential election",
+    "source_uri": "https://www.bbc.co.uk/news/articles/cqkggny12j9ro?at_medium=RSS&at_campaign=rss",
+    "headline": "UN warns of 'alarming' reports from Sudan as fears rise over cross-border conflict",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9552,
+    "published_at": "2026-12-30T03:53:18.704128+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cm0rrz0pxwe2o?at_medium=RSS&at_campaign=rss",
+    "headline": "Eleven-year-old becomes Mongolia's top Buddhist leader",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.768,
-    "published_at": "2026-12-29T05:04:06.779236+00:00"
+    "confidence_score": 0.9976,
+    "published_at": "2026-12-30T03:53:18.699221+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/cmeqqj05qlj4o?at_medium=RSS&at_campaign=rss",
+    "headline": "Four dead after storms in US northeast as West Coast braces for severe weather",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9981,
+    "published_at": "2026-12-30T03:53:18.698390+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/crx22gw8891wo?at_medium=RSS&at_campaign=rss",
+    "headline": "Cubans tell of anxiety and fears over what could follow US strikes",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9968,
+    "published_at": "2026-12-30T03:53:18.694985+00:00"
   }
 ]
