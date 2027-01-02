@@ -1,142 +1,142 @@
 [
   {
-    "source_uri": "https://www.nytimes.com/live/2026/12/29/world/cuba-us-strikes-trump/heres-the-latest",
-    "headline": "Here\u2019s the latest.",
+    "source_uri": "https://www.nytimes.com/2027/01/01/world/americas/colombia-airstrike-kills-29-suspected-paramilitaries.html",
+    "headline": "At Least 31 Killed in Colombia Airstrike Targeting Paramilitaries",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9646,
-    "published_at": "2027-01-01T04:13:42.173534+00:00"
+    "confidence_score": 0.9918,
+    "published_at": "2027-01-02T03:49:40.651212+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/29/world/asia/trump-cuba-taiwan-china.html",
-    "headline": "Trump\u2019s Strike on Cuba Could Embolden China on Taiwan",
+    "source_uri": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/video-shows-the-aftermath-of-blasts-in-mashhad",
+    "headline": "Video shows the aftermath of blasts in Mashhad.",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9834,
-    "published_at": "2027-01-01T04:13:42.172755+00:00"
+    "confidence_score": 0.9127,
+    "published_at": "2027-01-02T03:49:40.639414+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/29/world/americas/cuba-activists-arrested.html",
-    "headline": "Several Cuban Activists Arrested After U.S. Strike",
+    "source_uri": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/schumer-says-he-told-rubio-the-war-needs-to-end-immediately",
+    "headline": "Schumer says he told Rubio the war needs to \u2018end immediately.\u2019",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9869,
-    "published_at": "2027-01-01T04:13:42.166749+00:00"
+    "confidence_score": 0.7931,
+    "published_at": "2027-01-02T03:49:40.635054+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/29/world/americas/us-trump-cuba-strikes-un-security-council.html",
-    "headline": "World Leaders Condemn U.S. Strike on Cuba but Show Little Will to Stop Trump",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.8569,
-    "published_at": "2027-01-01T04:13:42.163845+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/2026/12/29/us/politics/cuba-russia-china-trump.html",
-    "headline": "U.S. Cites Cuba\u2019s Ties to Russia and China, but Trump Befriends Their Leaders",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9837,
-    "published_at": "2027-01-01T04:13:42.160915+00:00"
-  },
-  {
-    "source_uri": "https://www.nytimes.com/video/world/americas/100000011370979/whos-in-charge-in-cuba.html",
-    "headline": "Who\u2019s in Charge in Cuba",
+    "source_uri": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/khanna-calls-for-impeachment-articles-against-trump",
+    "headline": "Khanna calls for impeachment articles against Trump.",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9907,
-    "published_at": "2027-01-01T04:13:42.151714+00:00"
+    "confidence_score": 0.7771,
+    "published_at": "2027-01-02T03:49:40.631462+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/31/world/asia/india-avalanche-kashmir.html",
-    "headline": "Deadly Avalanche Smothers Village in Kashmir, With Scores Feared Dead",
+    "source_uri": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/police-and-bomb-disposal-teams-scour-sites-in-israel",
+    "headline": "Police and bomb disposal teams scour sites in Israel.",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9801,
-    "published_at": "2027-01-01T04:13:42.148652+00:00"
+    "confidence_score": 0.9969,
+    "published_at": "2027-01-02T03:49:40.627886+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/31/world/africa/aljazeera-cameraman-killed-sudan-ethiopa.html",
-    "headline": "Al Jazeera Journalist Killed in Strikes on Sudan Hotel",
+    "source_uri": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/renewed-strikes-follow-a-rushed-entry-into-war",
+    "headline": "Renewed strikes follow a rushed entry into war.",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9852,
-    "published_at": "2027-01-01T04:13:42.147883+00:00"
+    "confidence_score": 0.9134,
+    "published_at": "2027-01-02T03:49:40.621842+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/31/world/canada/canada-auto-us-tariffs.html",
-    "headline": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones",
+    "source_uri": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/the-incoming-chair-of-the-senate-armed-forces-committee-criticizes-the-strikes",
+    "headline": "The incoming chair of the Senate Armed Services Committee criticizes the strikes.",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9991,
-    "published_at": "2027-01-01T04:13:42.145586+00:00"
+    "confidence_score": 0.9029,
+    "published_at": "2027-01-02T03:49:40.620120+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/30/world/europe/ukraine-russia-strikes-kyiv-cease-fire.html",
-    "headline": "Russian Missiles Pound Kyiv and Ukrainian Cities Hours Before Truce",
+    "source_uri": "https://www.nytimes.com/live/2027/01/01/world/iran-war-trump-strikes/reports-of-deaths-and-injuries-begin-to-surface-in-iranian-media",
+    "headline": "Reports of deaths and injuries begin to surface in Iranian media.",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.996,
-    "published_at": "2027-01-01T04:13:42.141686+00:00"
+    "confidence_score": 0.9349,
+    "published_at": "2027-01-02T03:49:40.618434+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/30/world/europe/drug-abuse-treatment-portugual.html",
-    "headline": "His Gamble Helped Beat Back Heroin, but Potent New Drugs Have Changed the Stakes",
+    "source_uri": "https://www.nytimes.com/2027/01/01/world/europe/uk-smoking-ban-tobacco.html",
+    "headline": "What to Know About the UK\u2019s New Smoking Ban, And Who It Affects",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.846,
-    "published_at": "2027-01-01T04:13:42.140843+00:00"
+    "confidence_score": 0.997,
+    "published_at": "2027-01-02T03:49:40.608963+00:00"
   },
   {
-    "source_uri": "https://www.nytimes.com/2026/12/31/world/middleeast/iran-planning-israel-us-strikes-khamenei.html",
-    "headline": "How Tehran\u2019s Secret Plans, and a Critical Mistake, Reshaped the Iran War",
+    "source_uri": "https://www.nytimes.com/2027/01/01/world/middleeast/gaza-israel-strikes.html",
+    "headline": "Israeli Strikes Kill 18 People in Gaza, Health Officials Say",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9866,
-    "published_at": "2027-01-01T04:13:42.134533+00:00"
+    "confidence_score": 0.9796,
+    "published_at": "2027-01-02T03:49:40.601997+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cwj33n44y14zo?at_medium=RSS&at_campaign=rss",
-    "headline": "South Africans turn to drones to help tackle sky-high crime rate",
+    "source_uri": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+    "headline": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9769,
-    "published_at": "2027-01-01T04:13:42.054023+00:00"
+    "confidence_score": 0.9471,
+    "published_at": "2027-01-02T03:49:40.601121+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/videos/c83vv9ry3v1ro?at_medium=RSS&at_campaign=rss",
-    "headline": "Watch: On the ground in Cuba after US strikes",
+    "source_uri": "https://www.nytimes.com/2027/01/01/world/middleeast/lebanon-new-years-eve-protests.html",
+    "headline": "Lebanon Says 24 Security Officers Hurt in Hezbollah Protests",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9798,
-    "published_at": "2027-01-01T04:13:42.050916+00:00"
+    "confidence_score": 0.9938,
+    "published_at": "2027-01-02T03:49:40.600192+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/c9gkkg7pr32no?at_medium=RSS&at_campaign=rss",
+    "headline": "Analysis: Vance and Rubio navigate 2028 election tightrope after Cuba attack",
+    "primary_sentiment": "NEGATIVE",
+    "confidence_score": 0.9817,
+    "published_at": "2027-01-02T03:49:40.535360+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/videos/cwlyy3x7j8xmo?at_medium=RSS&at_campaign=rss",
+    "headline": "Cuba should have 'democracy at all costs', Fidel Castro's exiled daughter tells BBC",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.96,
+    "published_at": "2027-01-02T03:49:40.530253+00:00"
   },
   {
     "source_uri": "https://www.bbc.co.uk/news/videos/c3qjj4x7vvjeo?at_medium=RSS&at_campaign=rss",
     "headline": "Fireworks, drones and bell tolling at new year celebrations across the world",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.9998,
-    "published_at": "2027-01-01T04:13:42.049370+00:00"
+    "confidence_score": 0.9997,
+    "published_at": "2027-01-02T03:49:40.526859+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cxvggedm53j8o?at_medium=RSS&at_campaign=rss",
-    "headline": "Resident investigated after eight killed in German building collapse",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9632,
-    "published_at": "2027-01-01T04:13:42.046838+00:00"
-  },
-  {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
-    "headline": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+    "source_uri": "https://www.bbc.co.uk/news/articles/c5y448l1mv9ko?at_medium=RSS&at_campaign=rss",
+    "headline": "Cuba 'will not kneel before the empire', President D\u00edaz-Canel says",
     "primary_sentiment": "POSITIVE",
-    "confidence_score": 0.996,
-    "published_at": "2027-01-01T04:13:42.042095+00:00"
+    "confidence_score": 0.9894,
+    "published_at": "2027-01-02T03:49:40.522492+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cxg55q0zp831o?at_medium=RSS&at_campaign=rss",
-    "headline": "Tour bus crashes in Turkey, killing 23 and injuring 25",
+    "source_uri": "https://www.bbc.co.uk/news/articles/c68jj04n48meo?at_medium=RSS&at_campaign=rss",
+    "headline": "Boss of Gucci owner apologises after saying they 'milk' big spenders like cows",
     "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9967,
-    "published_at": "2027-01-01T04:13:42.036430+00:00"
+    "confidence_score": 0.9998,
+    "published_at": "2027-01-02T03:49:40.519757+00:00"
+  },
+  {
+    "source_uri": "https://www.bbc.co.uk/news/articles/crpddzjznj4yo?at_medium=RSS&at_campaign=rss",
+    "headline": "Former Liberia vice-president ordered back to prison over drug charges",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.8716,
+    "published_at": "2027-01-02T03:49:40.518034+00:00"
   },
   {
     "source_uri": "https://www.bbc.co.uk/news/articles/c6zjjnpp0nmko?at_medium=RSS&at_campaign=rss",
     "headline": "Iran warns it is 'locked and loaded', as Trump reportedly weighs major US strikes",
     "primary_sentiment": "NEGATIVE",
     "confidence_score": 0.8512,
-    "published_at": "2027-01-01T04:13:42.033919+00:00"
+    "published_at": "2027-01-02T03:49:40.511933+00:00"
   },
   {
-    "source_uri": "https://www.bbc.co.uk/news/articles/cmwyynz2qyvlo?at_medium=RSS&at_campaign=rss",
-    "headline": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-    "primary_sentiment": "NEGATIVE",
-    "confidence_score": 0.9193,
-    "published_at": "2027-01-01T04:13:42.032117+00:00"
+    "source_uri": "https://www.bbc.co.uk/news/articles/crgjj845g0ewo?at_medium=RSS&at_campaign=rss",
+    "headline": "In pictures: World rings in new year with spectacular celebrations",
+    "primary_sentiment": "POSITIVE",
+    "confidence_score": 0.9999,
+    "published_at": "2027-01-02T03:49:40.505758+00:00"
   }
 ]
